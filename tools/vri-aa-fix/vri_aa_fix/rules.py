@@ -93,7 +93,7 @@ def top_letter_rule(label):
     Tall after ခ ဂ င ဒ ပ ဝ, short otherwise.  Only stacks and kinzi without medials; used only
     where no explicit rule exists, and off by default."""
     kind, _, rest = label.partition("/")
-    if kind not in ("stack", "kinzi") or not rest:
+    if kind not in ("stack", "kinzi") or not rest or label in UNRULED:
         return None
     form = TALL if rest[0] in TOP_LETTER else SHORT
     return form, INFERRED, f"top-letter rule: top consonant {rest[0]} -> {form}; no print sample of this context"

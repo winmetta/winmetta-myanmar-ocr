@@ -93,6 +93,10 @@ class Inferred(unittest.TestCase):
             if label.startswith(("stack/", "kinzi/")):
                 self.assertEqual(rules.top_letter_rule(label)[0], form, label)
 
+    def test_unruled_contexts_never_touched_even_when_inferred(self):
+        s = f"ဍ္ဍ{T} ဇ္ဈ{T} ဏ္ဏ{T} ဋ္ဋ{T} မ္ဓ{T} ယ္ဓ{T} ရ္ဓ{T}"
+        self.assertEqual(core.correct(s, True, True)[0], s)
+
     def test_medial_stacks_not_inferred(self):
         s = f"န္တွ{T}"
         self.assertEqual(core.correct(s, True, True)[0], s)
