@@ -37,7 +37,7 @@ sign. So a glyph "short" on a plain-င example is mostly a box error, which is 
 
 ## 3. Plain င + aa: counts (OCR reading; glyph check; person 0)
 
-"found" = examples the OCR read as plain င (no virama or kinzi before it) with an aa sign. Aa is shown as ⟨aa⟩. Full table: [data/counts-nga.md](data/counts-nga.md).
+"found" = examples the OCR read as plain င (no virama or kinzi before it) with an aa sign. Aa is shown as ⟨aa⟩. Full table: [evidence-data/counts-nga.md](evidence-data/counts-nga.md).
 
 | Context | Book | Found | OCR tall / short | Glyph tall / short / unsure | Person confirmed |
 |---|---|---|---|---|---|
@@ -87,7 +87,7 @@ The caveats are in section 6.
 ## 6. Exceptions to the modern rule seen in the prose scans
 
 The rule: tall after ခ ဂ င ဒ ပ ဝ with no medial; short after medials, except the decided tall ဒွ ခွ ဝှ. Full list of every context where the OCR reading differs:
-[data/deviations.md](data/deviations.md). Most are OCR errors or Pali words (the nissaya is mostly Pali with Burmese glosses). Items worth a person's look:
+[evidence-data/deviations.md](evidence-data/deviations.md). Most are OCR errors or Pali words (the nissaya is mostly Pali with Burmese glosses). Items worth a person's look:
 
 | Case | Book | Observation |
 |---|---|---|
@@ -136,4 +136,4 @@ What this adds:
 - **The modern books write ငှာ short, not ငှါ:** 65 short against 1 tall by OCR (the one is probably a misreading) and 0 tall in all four text layers. Only the old `nissaya-parajika` print mixes both (9 tall, 7 short). That fits your decision (`ငှာ` default, `ငှါ` accepted as an exception).
 - **ငြာ / ငြား is short** in all four books (OCR 0 tall of about 25).
 - **ငေါ / ငော:** 14 OCR readings in the four books (constitution and `mhyaw-lin-chet`, 12 tall and 2 short by OCR); still too few and too noisy to conclude from them, and no person has looked at what words they are.
-- Counts for every book and context are in [data/counts-nga.md](data/counts-nga.md), the text-layer counts in [data/textlayer.json](data/textlayer.json). Glyph-check held-out accuracy: constitution 91.5%, `mhyaw-lin-chet` 81.6% (lowest, 87.7% when confident), `shwe-gyin-nikaya` 94.3%, `sape-wutsan-3` 94.8%. Still 0 person-confirmed.
+- Counts for every book and context are in [evidence-data/counts-nga.md](evidence-data/counts-nga.md), the text-layer counts in [evidence-data/textlayer.json](evidence-data/textlayer.json). Glyph-check held-out accuracy: constitution 91.5%, `mhyaw-lin-chet` 81.6% (lowest, 87.7% when confident), `shwe-gyin-nikaya` 94.3%, `sape-wutsan-3` 94.8%. Still 0 person-confirmed.

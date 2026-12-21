@@ -24,13 +24,13 @@ provisional. This analysis looks for print evidence in Burmese prose. It reports
 | File | What |
 |---|---|
 | `REPORT.md` | findings, table, exceptions, limits, whether more books are needed |
-| `data/counts-nga.md` | plain-င counts by context and book (OCR and glyph readings) |
-| `data/deviations.md` | every plain head where the OCR reading differs from the modern rule (short contexts of 10 or so characters of OCR text, no images) |
-| `data/summary.json` | glyph-check accuracy and group counts |
-| `data/poetry-text-layer.jsonl` | the 249 text-layer examples (page, short Unicode context, text-layer call, Tesseract call) |
+| `evidence-data/counts-nga.md` | plain-င counts by context and book (OCR and glyph readings) |
+| `evidence-data/deviations.md` | every plain head where the OCR reading differs from the modern rule (short contexts of 10 or so characters of OCR text, no images) |
+| `evidence-data/summary.json` | glyph-check accuracy and group counts |
+| `evidence-data/poetry-text-layer.jsonl` | the 249 text-layer examples (page, short Unicode context, text-layer call, Tesseract call) |
 | `scripts-as-run/` | the three scripts exactly as run (they live in `scripts/` of the repo) |
 | `download-request.md` | the four extra books (downloaded after the Tech Lead said yes) |
-| `data/textlayer.json` | text-layer counts and short Unicode contexts for the four extra books |
+| `evidence-data/textlayer.json` | text-layer counts and short Unicode contexts for the four extra books |
 
 ## Reproduce
 
