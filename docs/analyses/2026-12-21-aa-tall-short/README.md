@@ -13,12 +13,12 @@ The Tech Lead decided several rules before and after seeing the evidence (listed
 ## How (in order)
 
 1. **Probe** (`just aa-probe`): for each of 79 scan PDFs (KBRL Sixth Synod `0000NN.pdf`, DhammaDownload 2010), OCR six pages and score
-   them against every CST root-text file to learn which files the volume holds. Result: `data/volmap.json`.
+   them against every CST root-text file to learn which files the volume holds. Result: `evidence-data/volmap.json`.
 2. **Collect** (`just aa-collect --pages 30`, then `--pages 35 --tag pass2`): seeded page sample per volume (`aa_evidence.SEED = 20261221`),
    `pdftoppm -r 200`, Tesseract 5.5.4 `best:mya` psm 6 with per-symbol boxes, alignment with CST by `align.py`, then every aa sign in the aligned text is
    recorded with its context (plain / stack / kinzi, medials, ေ), the CST spelling, the OCR's reading at that spot, whether the letter before the sign matched
    ("anchored") and the sign's box. 4,196 pages, 298,293 signs, 77 volumes. Full file `data/aa-evidence/examples.jsonl` (122 MB, regenerable, not kept here);
-   a 2,000-line seeded sample is `data/examples-sample-2000.jsonl`.
+   a 2,000-line seeded sample is `evidence-data/examples-sample-2000.jsonl`.
 3. **Glyph check** (`aa_pack.py`): logistic regression on the sign's pixels, trained only on settled controls (plain ခ ဂ ပ ဝ tall; plain က တ မ န ရ သ လ ယ short)
    per scan family; held-out accuracy 96.2% (KBRL) and 91.1% (DhammaDownload). Snapping boxes to the ink was tried and made it worse, so it is off.
 4. **Dictionaries** (`just aa-dict`): the same context counts in the modern Myanmar-authored Pali dictionaries (`pali-myanmar-dictionaries` v0.3.0).
@@ -36,7 +36,7 @@ The Tech Lead decided several rules before and after seeing the evidence (listed
 | `evidence-table.md` | per-context counts: found, VRI tall/short, OCR tall/short/other, glyph tall/short/unsure, status |
 | `hypotheses.md` | Gemini's claims tested against the print |
 | `pack/` | the review-pack HTML pages (index.html, hypotheses.html, one per context) |
-| `data/` | `summary.json`, `context-index.json`, `volmap.json`, `dict-contexts.json`, a 2,000-line sample of the examples |
+| `evidence-data/` (not `data/`, which `.gitignore` excludes) | `summary.json`, `context-index.json`, `volmap.json`, `dict-contexts.json`, a 2,000-line sample of the examples |
 | `scripts-as-run/` | the code exactly as run (aa_evidence.py, aa_pack.py, align.py with the added `lines` argument, dictionary and hypothesis scripts, the justfile recipes) |
 
 ## Reproduce

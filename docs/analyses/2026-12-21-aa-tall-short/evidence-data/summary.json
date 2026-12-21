@@ -1,0 +1,3039 @@
+{
+ "glyph_classifier": {
+  "dd": {
+   "train": 8000,
+   "test": 4000,
+   "heldout_accuracy": 0.9105,
+   "confusion": {
+    "tall_as_tall": 1786,
+    "tall_as_short": 214,
+    "short_as_short": 1856,
+    "short_as_tall": 144
+   },
+   "confident_fraction": 0.829,
+   "accuracy_when_confident": 0.965
+  },
+  "kbrl": {
+   "train": 8000,
+   "test": 4000,
+   "heldout_accuracy": 0.9615,
+   "confusion": {
+    "tall_as_tall": 1919,
+    "tall_as_short": 81,
+    "short_as_short": 1927,
+    "short_as_tall": 73
+   },
+   "confident_fraction": 0.936,
+   "accuracy_when_confident": 0.9834
+  }
+ },
+ "contexts": {
+  "stack:တ္ထ": {
+   "dd": {
+    "n": 549,
+    "cst_short": 549,
+    "call_short": 548,
+    "glyph_unsure": 83,
+    "glyph_short": 452,
+    "glyph_tall": 14,
+    "call_other": 1
+   },
+   "kbrl": {
+    "n": 740,
+    "cst_short": 740,
+    "call_short": 740,
+    "glyph_short": 712,
+    "glyph_unsure": 23,
+    "glyph_tall": 5
+   }
+  },
+  "plain:အ": {
+   "dd": {
+    "n": 6233,
+    "cst_short": 6233,
+    "call_short": 6139,
+    "glyph_short": 4894,
+    "glyph_unsure": 1165,
+    "call_other": 94,
+    "glyph_tall": 174
+   },
+   "kbrl": {
+    "n": 7342,
+    "cst_short": 7342,
+    "call_short": 7257,
+    "glyph_short": 6835,
+    "glyph_unsure": 441,
+    "glyph_tall": 66,
+    "call_other": 85
+   }
+  },
+  "plain:ဒ": {
+   "dd": {
+    "n": 2167,
+    "cst_short": 2167,
+    "call_tall": 2102,
+    "glyph_tall": 1597,
+    "glyph_unsure": 489,
+    "call_short": 5,
+    "glyph_short": 81,
+    "call_other": 60
+   },
+   "kbrl": {
+    "n": 2792,
+    "cst_short": 2792,
+    "call_tall": 2762,
+    "glyph_tall": 2202,
+    "glyph_unsure": 529,
+    "call_short": 5,
+    "glyph_short": 61,
+    "call_other": 25
+   }
+  },
+  "plain:မ": {
+   "dd": {
+    "n": 4678,
+    "cst_short": 4678,
+    "call_short": 4285,
+    "glyph_short": 3286,
+    "glyph_unsure": 1216,
+    "call_other": 393,
+    "glyph_tall": 176
+   },
+   "kbrl": {
+    "n": 5471,
+    "cst_short": 5471,
+    "call_short": 5130,
+    "glyph_short": 4392,
+    "glyph_unsure": 924,
+    "call_other": 341,
+    "glyph_tall": 155
+   }
+  },
+  "stack:ဋ္ဌ": {
+   "dd": {
+    "n": 1217,
+    "cst_short": 1217,
+    "call_short": 1190,
+    "glyph_tall": 70,
+    "glyph_short": 881,
+    "glyph_unsure": 266,
+    "call_other": 27
+   },
+   "kbrl": {
+    "n": 1426,
+    "cst_short": 1426,
+    "call_short": 1414,
+    "glyph_short": 1230,
+    "call_other": 12,
+    "glyph_unsure": 144,
+    "glyph_tall": 52
+   }
+  },
+  "plain:ဝ": {
+   "dd": {
+    "n": 4552,
+    "cst_tall": 4552,
+    "call_tall": 4215,
+    "glyph_tall": 3654,
+    "glyph_unsure": 761,
+    "glyph_short": 137,
+    "call_other": 337
+   },
+   "kbrl": {
+    "n": 5304,
+    "cst_tall": 5304,
+    "call_tall": 4809,
+    "glyph_tall": 4919,
+    "glyph_short": 90,
+    "call_other": 495,
+    "glyph_unsure": 295
+   }
+  },
+  "plain:ပ": {
+   "dd": {
+    "n": 4528,
+    "cst_tall": 4528,
+    "call_tall": 4465,
+    "glyph_tall": 3271,
+    "glyph_unsure": 1093,
+    "glyph_short": 164,
+    "call_other": 63
+   },
+   "kbrl": {
+    "n": 5146,
+    "cst_tall": 5146,
+    "call_tall": 5122,
+    "glyph_unsure": 577,
+    "glyph_tall": 4497,
+    "call_other": 24,
+    "glyph_short": 72
+   }
+  },
+  "stack:စ္ဆ": {
+   "dd": {
+    "n": 851,
+    "cst_short": 851,
+    "call_short": 784,
+    "glyph_tall": 40,
+    "glyph_short": 661,
+    "glyph_unsure": 150,
+    "call_other": 67
+   },
+   "kbrl": {
+    "n": 1019,
+    "cst_short": 1019,
+    "call_short": 976,
+    "glyph_short": 889,
+    "glyph_unsure": 103,
+    "glyph_tall": 27,
+    "call_other": 43
+   }
+  },
+  "stack:ဇ္ဇ": {
+   "dd": {
+    "n": 201,
+    "cst_short": 201,
+    "call_short": 201,
+    "glyph_short": 144,
+    "glyph_tall": 14,
+    "glyph_unsure": 43
+   },
+   "kbrl": {
+    "n": 254,
+    "cst_short": 254,
+    "call_short": 254,
+    "glyph_short": 188,
+    "glyph_tall": 20,
+    "glyph_unsure": 46
+   }
+  },
+  "plain:တ+ေ": {
+   "dd": {
+    "n": 4440,
+    "cst_short": 4440,
+    "call_short": 4411,
+    "glyph_short": 3804,
+    "glyph_tall": 78,
+    "glyph_unsure": 558,
+    "call_other": 29
+   },
+   "kbrl": {
+    "n": 4893,
+    "cst_short": 4893,
+    "call_short": 4880,
+    "glyph_short": 4647,
+    "glyph_unsure": 220,
+    "glyph_tall": 26,
+    "call_other": 13
+   }
+  },
+  "plain:ဏ+ေ": {
+   "dd": {
+    "n": 471,
+    "cst_short": 471,
+    "call_short": 462,
+    "glyph_short": 419,
+    "glyph_unsure": 47,
+    "call_other": 9,
+    "glyph_tall": 5
+   },
+   "kbrl": {
+    "n": 636,
+    "cst_short": 636,
+    "call_short": 632,
+    "glyph_short": 620,
+    "glyph_unsure": 14,
+    "call_other": 4,
+    "glyph_tall": 2
+   }
+  },
+  "plain:ဂ+ေ": {
+   "dd": {
+    "n": 812,
+    "cst_tall": 812,
+    "call_tall": 790,
+    "glyph_tall": 698,
+    "glyph_unsure": 98,
+    "call_other": 22,
+    "glyph_short": 16
+   },
+   "kbrl": {
+    "n": 1098,
+    "cst_tall": 1098,
+    "call_tall": 1075,
+    "glyph_tall": 1035,
+    "glyph_unsure": 56,
+    "glyph_short": 7,
+    "call_other": 23
+   }
+  },
+  "plain:မ+ေ": {
+   "dd": {
+    "n": 1421,
+    "cst_short": 1421,
+    "call_short": 1338,
+    "glyph_short": 1105,
+    "glyph_unsure": 277,
+    "call_other": 83,
+    "glyph_tall": 39
+   },
+   "kbrl": {
+    "n": 1688,
+    "cst_short": 1688,
+    "call_short": 1630,
+    "glyph_short": 1431,
+    "glyph_unsure": 222,
+    "glyph_tall": 35,
+    "call_other": 58
+   }
+  },
+  "plain:န+ေ": {
+   "dd": {
+    "n": 2885,
+    "cst_short": 2885,
+    "call_short": 2780,
+    "glyph_short": 2341,
+    "glyph_unsure": 454,
+    "call_other": 105,
+    "glyph_tall": 90
+   },
+   "kbrl": {
+    "n": 3512,
+    "cst_short": 3512,
+    "call_short": 3456,
+    "glyph_short": 3401,
+    "call_other": 56,
+    "glyph_unsure": 95,
+    "glyph_tall": 16
+   }
+  },
+  "plain:ထ": {
+   "dd": {
+    "n": 1721,
+    "cst_short": 1721,
+    "call_short": 1713,
+    "glyph_short": 1356,
+    "glyph_unsure": 335,
+    "glyph_tall": 30,
+    "call_other": 8
+   },
+   "kbrl": {
+    "n": 1840,
+    "cst_short": 1840,
+    "call_short": 1838,
+    "glyph_short": 1571,
+    "glyph_unsure": 257,
+    "call_other": 2,
+    "glyph_tall": 12
+   }
+  },
+  "plain:ဘ+ေ": {
+   "dd": {
+    "n": 775,
+    "cst_short": 775,
+    "call_short": 759,
+    "glyph_tall": 18,
+    "glyph_short": 656,
+    "glyph_unsure": 101,
+    "call_other": 16
+   },
+   "kbrl": {
+    "n": 979,
+    "cst_short": 979,
+    "call_other": 11,
+    "glyph_short": 945,
+    "call_short": 968,
+    "glyph_unsure": 29,
+    "glyph_tall": 5
+   }
+  },
+  "plain:န": {
+   "dd": {
+    "n": 7348,
+    "cst_short": 7348,
+    "call_short": 7162,
+    "glyph_short": 6080,
+    "call_other": 186,
+    "glyph_unsure": 1081,
+    "glyph_tall": 187
+   },
+   "kbrl": {
+    "n": 8452,
+    "cst_short": 8452,
+    "call_short": 8422,
+    "glyph_short": 8142,
+    "glyph_unsure": 260,
+    "call_other": 30,
+    "glyph_tall": 50
+   }
+  },
+  "plain:တွ": {
+   "dd": {
+    "n": 2065,
+    "cst_short": 2065,
+    "call_short": 1999,
+    "glyph_short": 1657,
+    "glyph_unsure": 350,
+    "call_other": 66,
+    "glyph_tall": 58
+   },
+   "kbrl": {
+    "n": 2316,
+    "cst_short": 2316,
+    "call_short": 2249,
+    "glyph_short": 2228,
+    "glyph_tall": 14,
+    "call_other": 67,
+    "glyph_unsure": 74
+   }
+  },
+  "plain:ဝ+ေ": {
+   "dd": {
+    "n": 1006,
+    "cst_tall": 1006,
+    "call_tall": 942,
+    "glyph_tall": 838,
+    "glyph_unsure": 142,
+    "glyph_short": 26,
+    "call_other": 64
+   },
+   "kbrl": {
+    "n": 1305,
+    "cst_tall": 1305,
+    "call_tall": 1235,
+    "glyph_tall": 1244,
+    "glyph_unsure": 50,
+    "call_other": 70,
+    "glyph_short": 11
+   }
+  },
+  "plain:နှ": {
+   "dd": {
+    "n": 14,
+    "cst_short": 14,
+    "call_short": 13,
+    "glyph_short": 10,
+    "glyph_unsure": 3,
+    "call_other": 1,
+    "glyph_tall": 1
+   },
+   "kbrl": {
+    "n": 9,
+    "cst_short": 9,
+    "call_short": 9,
+    "glyph_short": 5,
+    "glyph_unsure": 4
+   }
+  },
+  "plain:ဓ+ေ": {
+   "dd": {
+    "n": 328,
+    "cst_short": 328,
+    "call_short": 319,
+    "glyph_short": 281,
+    "call_other": 9,
+    "glyph_unsure": 40,
+    "glyph_tall": 7
+   },
+   "kbrl": {
+    "n": 332,
+    "cst_short": 332,
+    "call_short": 322,
+    "glyph_short": 312,
+    "glyph_unsure": 18,
+    "call_other": 10,
+    "glyph_tall": 2
+   }
+  },
+  "plain:သ": {
+   "dd": {
+    "n": 3909,
+    "cst_short": 3909,
+    "call_short": 3837,
+    "glyph_unsure": 683,
+    "glyph_short": 3142,
+    "call_other": 72,
+    "glyph_tall": 84
+   },
+   "kbrl": {
+    "n": 4651,
+    "cst_short": 4651,
+    "call_short": 4614,
+    "glyph_short": 4251,
+    "glyph_tall": 42,
+    "glyph_unsure": 358,
+    "call_other": 37
+   }
+  },
+  "plain:လ": {
+   "dd": {
+    "n": 1466,
+    "cst_short": 1466,
+    "call_short": 1452,
+    "glyph_short": 1166,
+    "glyph_unsure": 266,
+    "glyph_tall": 34,
+    "call_other": 14
+   },
+   "kbrl": {
+    "n": 1621,
+    "cst_short": 1621,
+    "call_short": 1616,
+    "glyph_short": 1441,
+    "glyph_unsure": 163,
+    "glyph_tall": 17,
+    "call_other": 5
+   }
+  },
+  "plain:ခ+ေ": {
+   "dd": {
+    "n": 2200,
+    "cst_tall": 2200,
+    "call_tall": 2156,
+    "glyph_unsure": 201,
+    "glyph_tall": 1961,
+    "glyph_short": 38,
+    "call_other": 44
+   },
+   "kbrl": {
+    "n": 2908,
+    "cst_tall": 2908,
+    "call_tall": 2869,
+    "glyph_tall": 2848,
+    "call_other": 39,
+    "glyph_short": 15,
+    "glyph_unsure": 45
+   }
+  },
+  "plain:ဟ": {
+   "dd": {
+    "n": 2146,
+    "cst_short": 2146,
+    "call_short": 2133,
+    "glyph_unsure": 363,
+    "glyph_short": 1723,
+    "glyph_tall": 60,
+    "call_other": 13
+   },
+   "kbrl": {
+    "n": 2970,
+    "cst_short": 2970,
+    "call_short": 2963,
+    "glyph_short": 2678,
+    "glyph_unsure": 246,
+    "call_other": 7,
+    "glyph_tall": 46
+   }
+  },
+  "plain:တ": {
+   "dd": {
+    "n": 4273,
+    "cst_short": 4273,
+    "call_short": 4260,
+    "glyph_short": 3439,
+    "glyph_unsure": 738,
+    "glyph_tall": 96,
+    "call_other": 13
+   },
+   "kbrl": {
+    "n": 4995,
+    "cst_short": 4995,
+    "call_short": 4989,
+    "glyph_short": 4518,
+    "glyph_unsure": 434,
+    "call_other": 6,
+    "glyph_tall": 43
+   }
+  },
+  "stack:က္က": {
+   "dd": {
+    "n": 197,
+    "cst_short": 197,
+    "call_short": 197,
+    "glyph_short": 162,
+    "glyph_unsure": 31,
+    "glyph_tall": 4
+   },
+   "kbrl": {
+    "n": 251,
+    "cst_short": 251,
+    "call_short": 250,
+    "glyph_short": 241,
+    "glyph_unsure": 9,
+    "call_other": 1,
+    "glyph_tall": 1
+   }
+  },
+  "plain:ရ": {
+   "dd": {
+    "n": 3299,
+    "cst_short": 3299,
+    "call_short": 3296,
+    "glyph_short": 2361,
+    "glyph_unsure": 764,
+    "call_other": 3,
+    "glyph_tall": 174
+   },
+   "kbrl": {
+    "n": 3871,
+    "cst_short": 3871,
+    "call_short": 3870,
+    "glyph_unsure": 448,
+    "glyph_short": 3268,
+    "glyph_tall": 155,
+    "call_other": 1
+   }
+  },
+  "plain:ဏ": {
+   "dd": {
+    "n": 1328,
+    "cst_short": 1328,
+    "call_short": 1272,
+    "glyph_short": 1119,
+    "glyph_unsure": 170,
+    "call_other": 56,
+    "glyph_tall": 39
+   },
+   "kbrl": {
+    "n": 1435,
+    "cst_short": 1435,
+    "call_short": 1395,
+    "glyph_short": 1401,
+    "call_other": 40,
+    "glyph_unsure": 21,
+    "glyph_tall": 13
+   }
+  },
+  "plain:ယ": {
+   "dd": {
+    "n": 5527,
+    "cst_short": 5527,
+    "call_short": 5488,
+    "glyph_unsure": 853,
+    "glyph_short": 4520,
+    "call_other": 39,
+    "glyph_tall": 154
+   },
+   "kbrl": {
+    "n": 6784,
+    "cst_short": 6784,
+    "call_short": 6764,
+    "glyph_short": 6414,
+    "glyph_tall": 58,
+    "glyph_unsure": 312,
+    "call_other": 20
+   }
+  },
+  "plain:ည": {
+   "dd": {
+    "n": 2495,
+    "cst_short": 2495,
+    "call_short": 2467,
+    "glyph_short": 2024,
+    "glyph_unsure": 300,
+    "glyph_tall": 171,
+    "call_other": 28
+   },
+   "kbrl": {
+    "n": 2865,
+    "cst_short": 2865,
+    "call_short": 2837,
+    "glyph_short": 2618,
+    "glyph_tall": 180,
+    "call_other": 28,
+    "glyph_unsure": 67
+   }
+  },
+  "stack:ဂ္ဂ": {
+   "dd": {
+    "n": 274,
+    "cst_tall": 274,
+    "call_tall": 268,
+    "glyph_tall": 206,
+    "glyph_unsure": 58,
+    "call_other": 6,
+    "glyph_short": 10
+   },
+   "kbrl": {
+    "n": 261,
+    "cst_tall": 261,
+    "call_tall": 260,
+    "glyph_tall": 220,
+    "glyph_short": 8,
+    "glyph_unsure": 33,
+    "call_other": 1
+   }
+  },
+  "stack:တ္တ": {
+   "dd": {
+    "n": 2223,
+    "cst_short": 2223,
+    "call_short": 2203,
+    "glyph_short": 1725,
+    "glyph_unsure": 391,
+    "glyph_tall": 107,
+    "call_other": 20
+   },
+   "kbrl": {
+    "n": 2572,
+    "cst_short": 2572,
+    "call_short": 2564,
+    "glyph_short": 2331,
+    "glyph_unsure": 101,
+    "glyph_tall": 140,
+    "call_other": 8
+   }
+  },
+  "plain:ဇ": {
+   "dd": {
+    "n": 3079,
+    "cst_short": 3079,
+    "call_short": 3056,
+    "glyph_short": 2467,
+    "glyph_unsure": 530,
+    "glyph_tall": 82,
+    "call_other": 23
+   },
+   "kbrl": {
+    "n": 3447,
+    "cst_short": 3447,
+    "call_short": 3443,
+    "glyph_short": 3178,
+    "glyph_unsure": 236,
+    "glyph_tall": 33,
+    "call_other": 4
+   }
+  },
+  "stack:န္န+ေ": {
+   "dd": {
+    "n": 270,
+    "cst_short": 270,
+    "call_short": 243,
+    "glyph_short": 195,
+    "glyph_unsure": 65,
+    "call_other": 27,
+    "glyph_tall": 10
+   },
+   "kbrl": {
+    "n": 468,
+    "cst_short": 468,
+    "call_short": 446,
+    "glyph_short": 410,
+    "glyph_unsure": 52,
+    "call_other": 22,
+    "glyph_tall": 6
+   }
+  },
+  "stack:မ္မ": {
+   "dd": {
+    "n": 2218,
+    "cst_short": 2218,
+    "call_short": 1987,
+    "glyph_short": 1497,
+    "glyph_tall": 235,
+    "glyph_unsure": 486,
+    "call_other": 231
+   },
+   "kbrl": {
+    "n": 2511,
+    "cst_short": 2511,
+    "call_other": 182,
+    "glyph_short": 2285,
+    "glyph_unsure": 163,
+    "call_short": 2329,
+    "glyph_tall": 63
+   }
+  },
+  "plain:ရ+ေ": {
+   "dd": {
+    "n": 2699,
+    "cst_short": 2699,
+    "call_short": 2697,
+    "glyph_short": 1911,
+    "glyph_unsure": 635,
+    "glyph_tall": 153,
+    "call_other": 2
+   },
+   "kbrl": {
+    "n": 3189,
+    "cst_short": 3189,
+    "call_short": 3188,
+    "glyph_unsure": 324,
+    "glyph_short": 2793,
+    "glyph_tall": 72,
+    "call_other": 1
+   }
+  },
+  "plain:ဟ+ေ": {
+   "dd": {
+    "n": 3192,
+    "cst_short": 3192,
+    "call_short": 3186,
+    "glyph_short": 2600,
+    "glyph_unsure": 539,
+    "glyph_tall": 53,
+    "call_other": 6
+   },
+   "kbrl": {
+    "n": 3513,
+    "cst_short": 3513,
+    "call_short": 3508,
+    "glyph_short": 3228,
+    "call_other": 5,
+    "glyph_unsure": 261,
+    "glyph_tall": 24
+   }
+  },
+  "plain:ယ+ေ": {
+   "dd": {
+    "n": 3843,
+    "cst_short": 3843,
+    "call_short": 3811,
+    "glyph_short": 3157,
+    "glyph_unsure": 581,
+    "call_other": 32,
+    "glyph_tall": 105
+   },
+   "kbrl": {
+    "n": 4446,
+    "cst_short": 4446,
+    "call_short": 4433,
+    "glyph_short": 4283,
+    "call_other": 13,
+    "glyph_tall": 33,
+    "glyph_unsure": 130
+   }
+  },
+  "plain:ဗြ": {
+   "dd": {
+    "n": 499,
+    "cst_short": 499,
+    "call_short": 488,
+    "glyph_short": 409,
+    "glyph_unsure": 81,
+    "call_other": 11,
+    "glyph_tall": 9
+   },
+   "kbrl": {
+    "n": 625,
+    "cst_short": 625,
+    "call_short": 622,
+    "glyph_short": 560,
+    "glyph_tall": 19,
+    "glyph_unsure": 46,
+    "call_other": 3
+   }
+  },
+  "plain:က": {
+   "dd": {
+    "n": 5747,
+    "cst_short": 5747,
+    "call_short": 5679,
+    "glyph_unsure": 923,
+    "glyph_short": 4697,
+    "call_other": 68,
+    "glyph_tall": 127
+   },
+   "kbrl": {
+    "n": 6507,
+    "cst_short": 6507,
+    "call_short": 6483,
+    "glyph_short": 6182,
+    "call_other": 24,
+    "glyph_unsure": 274,
+    "glyph_tall": 51
+   }
+  },
+  "plain:တြ": {
+   "dd": {
+    "n": 53,
+    "cst_short": 53,
+    "call_short": 51,
+    "glyph_short": 40,
+    "glyph_unsure": 7,
+    "glyph_tall": 6,
+    "call_other": 2
+   },
+   "kbrl": {
+    "n": 49,
+    "cst_short": 49,
+    "call_short": 48,
+    "glyph_short": 37,
+    "glyph_tall": 8,
+    "glyph_unsure": 4,
+    "call_other": 1
+   }
+  },
+  "plain:ဘ": {
+   "dd": {
+    "n": 1858,
+    "cst_short": 1858,
+    "call_short": 1835,
+    "glyph_short": 1508,
+    "call_other": 23,
+    "glyph_unsure": 307,
+    "glyph_tall": 43
+   },
+   "kbrl": {
+    "n": 2209,
+    "cst_short": 2209,
+    "call_short": 2198,
+    "glyph_short": 2021,
+    "glyph_unsure": 161,
+    "call_other": 11,
+    "glyph_tall": 27
+   }
+  },
+  "plain:လ+ေ": {
+   "dd": {
+    "n": 1973,
+    "cst_short": 1973,
+    "call_short": 1953,
+    "glyph_short": 1563,
+    "glyph_unsure": 368,
+    "glyph_tall": 42,
+    "call_other": 20
+   },
+   "kbrl": {
+    "n": 2258,
+    "cst_short": 2258,
+    "call_short": 2249,
+    "glyph_short": 2108,
+    "glyph_tall": 26,
+    "glyph_unsure": 124,
+    "call_other": 9
+   }
+  },
+  "stack:န္တ+ေ": {
+   "dd": {
+    "n": 708,
+    "cst_short": 708,
+    "call_short": 663,
+    "glyph_short": 594,
+    "glyph_unsure": 108,
+    "call_other": 45,
+    "glyph_tall": 6
+   },
+   "kbrl": {
+    "n": 811,
+    "cst_short": 811,
+    "call_short": 770,
+    "glyph_short": 765,
+    "call_other": 41,
+    "glyph_unsure": 39,
+    "glyph_tall": 7
+   }
+  },
+  "plain:က+ေ": {
+   "dd": {
+    "n": 2129,
+    "cst_short": 2129,
+    "call_short": 2116,
+    "glyph_short": 1791,
+    "glyph_unsure": 310,
+    "call_other": 13,
+    "glyph_tall": 28
+   },
+   "kbrl": {
+    "n": 2650,
+    "cst_short": 2650,
+    "call_short": 2630,
+    "glyph_short": 2553,
+    "glyph_tall": 21,
+    "glyph_unsure": 76,
+    "call_other": 20
+   }
+  },
+  "stack:က္ခ": {
+   "dd": {
+    "n": 869,
+    "cst_tall": 869,
+    "call_short": 861,
+    "glyph_short": 657,
+    "glyph_unsure": 175,
+    "call_other": 8,
+    "glyph_tall": 37
+   },
+   "kbrl": {
+    "n": 1151,
+    "cst_tall": 1151,
+    "call_short": 1147,
+    "glyph_short": 1010,
+    "glyph_unsure": 115,
+    "glyph_tall": 26,
+    "call_other": 3,
+    "call_tall": 1
+   }
+  },
+  "plain:ဓ": {
+   "dd": {
+    "n": 1351,
+    "cst_short": 1351,
+    "call_short": 1310,
+    "glyph_short": 1071,
+    "call_other": 41,
+    "glyph_unsure": 244,
+    "glyph_tall": 36
+   },
+   "kbrl": {
+    "n": 1668,
+    "cst_short": 1668,
+    "call_short": 1663,
+    "glyph_short": 1523,
+    "glyph_unsure": 118,
+    "glyph_tall": 27,
+    "call_other": 5
+   }
+  },
+  "plain:ယျ": {
+   "dd": {
+    "n": 431,
+    "cst_short": 431,
+    "call_short": 424,
+    "glyph_tall": 21,
+    "glyph_unsure": 67,
+    "glyph_short": 343,
+    "call_other": 7
+   },
+   "kbrl": {
+    "n": 623,
+    "cst_short": 623,
+    "call_short": 616,
+    "glyph_short": 574,
+    "call_other": 7,
+    "glyph_unsure": 41,
+    "glyph_tall": 8
+   }
+  },
+  "plain:ဗ": {
+   "dd": {
+    "n": 420,
+    "cst_short": 420,
+    "call_short": 415,
+    "glyph_short": 315,
+    "glyph_tall": 12,
+    "glyph_unsure": 93,
+    "call_other": 5
+   },
+   "kbrl": {
+    "n": 439,
+    "cst_short": 439,
+    "call_short": 430,
+    "glyph_short": 393,
+    "glyph_unsure": 42,
+    "call_other": 9,
+    "glyph_tall": 4
+   }
+  },
+  "stack:တ္တ+ေ": {
+   "dd": {
+    "n": 1149,
+    "cst_short": 1149,
+    "call_short": 1010,
+    "glyph_unsure": 196,
+    "glyph_short": 929,
+    "call_other": 139,
+    "glyph_tall": 24
+   },
+   "kbrl": {
+    "n": 1264,
+    "cst_short": 1264,
+    "call_short": 1093,
+    "glyph_short": 1192,
+    "call_other": 171,
+    "glyph_unsure": 63,
+    "glyph_tall": 9
+   }
+  },
+  "plain:သ+ေ": {
+   "dd": {
+    "n": 3460,
+    "cst_short": 3460,
+    "call_short": 3438,
+    "glyph_unsure": 419,
+    "glyph_short": 2967,
+    "call_other": 22,
+    "glyph_tall": 74
+   },
+   "kbrl": {
+    "n": 4061,
+    "cst_short": 4061,
+    "call_short": 4052,
+    "glyph_short": 3936,
+    "glyph_unsure": 103,
+    "glyph_tall": 22,
+    "call_other": 9
+   }
+  },
+  "stack:ဋ္ဌ+ေ": {
+   "dd": {
+    "n": 222,
+    "cst_short": 222,
+    "call_short": 222,
+    "glyph_short": 181,
+    "glyph_unsure": 35,
+    "glyph_tall": 6
+   },
+   "kbrl": {
+    "n": 336,
+    "cst_short": 336,
+    "call_short": 335,
+    "glyph_short": 312,
+    "glyph_unsure": 20,
+    "glyph_tall": 4,
+    "call_other": 1
+   }
+  },
+  "stack:န္ဓ": {
+   "dd": {
+    "n": 510,
+    "cst_short": 510,
+    "call_short": 505,
+    "glyph_short": 336,
+    "glyph_unsure": 116,
+    "glyph_tall": 58,
+    "call_other": 5
+   },
+   "kbrl": {
+    "n": 653,
+    "cst_short": 653,
+    "call_short": 646,
+    "glyph_short": 536,
+    "glyph_unsure": 95,
+    "call_other": 7,
+    "glyph_tall": 22
+   }
+  },
+  "plain:ဌ": {
+   "dd": {
+    "n": 200,
+    "cst_short": 200,
+    "call_short": 200,
+    "glyph_unsure": 50,
+    "glyph_short": 116,
+    "glyph_tall": 34
+   },
+   "kbrl": {
+    "n": 220,
+    "cst_short": 220,
+    "call_short": 220,
+    "glyph_short": 150,
+    "glyph_tall": 62,
+    "glyph_unsure": 8
+   }
+  },
+  "stack:ဗ္ဗ": {
+   "dd": {
+    "n": 875,
+    "cst_short": 875,
+    "call_short": 857,
+    "glyph_unsure": 243,
+    "glyph_short": 547,
+    "call_other": 18,
+    "glyph_tall": 85
+   },
+   "kbrl": {
+    "n": 1002,
+    "cst_short": 1002,
+    "call_short": 998,
+    "glyph_short": 734,
+    "glyph_tall": 53,
+    "glyph_unsure": 215,
+    "call_other": 4
+   }
+  },
+  "stack:မ္မ+ေ": {
+   "dd": {
+    "n": 945,
+    "cst_short": 945,
+    "call_short": 927,
+    "glyph_short": 742,
+    "glyph_unsure": 177,
+    "glyph_tall": 26,
+    "call_other": 18
+   },
+   "kbrl": {
+    "n": 1066,
+    "cst_short": 1066,
+    "call_short": 1064,
+    "glyph_short": 986,
+    "glyph_unsure": 52,
+    "call_other": 2,
+    "glyph_tall": 28
+   }
+  },
+  "plain:ဠ+ေ": {
+   "dd": {
+    "n": 19,
+    "cst_short": 19,
+    "call_short": 19,
+    "glyph_short": 16,
+    "glyph_unsure": 1,
+    "glyph_tall": 2
+   },
+   "kbrl": {
+    "n": 11,
+    "cst_short": 11,
+    "call_short": 11,
+    "glyph_short": 9,
+    "glyph_tall": 1,
+    "glyph_unsure": 1
+   }
+  },
+  "plain:မှ": {
+   "dd": {
+    "n": 167,
+    "cst_short": 167,
+    "call_short": 165,
+    "glyph_short": 139,
+    "glyph_unsure": 26,
+    "call_other": 2,
+    "glyph_tall": 2
+   },
+   "kbrl": {
+    "n": 242,
+    "cst_short": 242,
+    "call_short": 241,
+    "glyph_short": 216,
+    "glyph_unsure": 18,
+    "glyph_tall": 8,
+    "call_other": 1
+   }
+  },
+  "stack:န္န": {
+   "dd": {
+    "n": 514,
+    "cst_short": 514,
+    "call_short": 512,
+    "glyph_unsure": 97,
+    "glyph_short": 386,
+    "glyph_tall": 31,
+    "call_other": 2
+   },
+   "kbrl": {
+    "n": 780,
+    "cst_short": 780,
+    "call_short": 779,
+    "glyph_short": 693,
+    "glyph_tall": 25,
+    "glyph_unsure": 62,
+    "call_other": 1
+   }
+  },
+  "plain:ဗျ": {
+   "dd": {
+    "n": 630,
+    "cst_short": 630,
+    "call_short": 625,
+    "glyph_short": 425,
+    "glyph_unsure": 169,
+    "glyph_tall": 36,
+    "call_other": 5
+   },
+   "kbrl": {
+    "n": 779,
+    "cst_short": 779,
+    "call_short": 776,
+    "glyph_short": 657,
+    "glyph_tall": 41,
+    "glyph_unsure": 81,
+    "call_other": 3
+   }
+  },
+  "plain:ဃ": {
+   "dd": {
+    "n": 419,
+    "cst_short": 419,
+    "call_short": 414,
+    "glyph_short": 318,
+    "glyph_unsure": 72,
+    "glyph_tall": 29,
+    "call_other": 5
+   },
+   "kbrl": {
+    "n": 623,
+    "cst_short": 623,
+    "call_other": 5,
+    "glyph_short": 522,
+    "call_short": 618,
+    "glyph_tall": 78,
+    "glyph_unsure": 23
+   }
+  },
+  "stack:စ္စ+ေ": {
+   "dd": {
+    "n": 189,
+    "cst_short": 189,
+    "call_other": 24,
+    "glyph_unsure": 29,
+    "call_short": 165,
+    "glyph_short": 154,
+    "glyph_tall": 6
+   },
+   "kbrl": {
+    "n": 205,
+    "cst_short": 205,
+    "call_other": 18,
+    "glyph_short": 193,
+    "call_short": 187,
+    "glyph_unsure": 12
+   }
+  },
+  "stack:န္ဒ+ေ": {
+   "dd": {
+    "n": 34,
+    "cst_short": 34,
+    "call_short": 30,
+    "glyph_short": 27,
+    "call_other": 4,
+    "glyph_tall": 4,
+    "glyph_unsure": 3
+   },
+   "kbrl": {
+    "n": 52,
+    "cst_short": 52,
+    "call_short": 47,
+    "glyph_unsure": 7,
+    "glyph_short": 45,
+    "call_other": 5
+   }
+  },
+  "plain:ဒ+ေ": {
+   "dd": {
+    "n": 565,
+    "cst_short": 565,
+    "call_tall": 550,
+    "glyph_tall": 441,
+    "glyph_unsure": 104,
+    "glyph_short": 20,
+    "call_other": 15
+   },
+   "kbrl": {
+    "n": 664,
+    "cst_short": 664,
+    "call_tall": 651,
+    "glyph_tall": 592,
+    "call_other": 11,
+    "glyph_unsure": 60,
+    "glyph_short": 12,
+    "call_short": 2
+   }
+  },
+  "plain:ဃ+ေ": {
+   "dd": {
+    "n": 90,
+    "cst_short": 90,
+    "call_short": 90,
+    "glyph_short": 78,
+    "glyph_unsure": 11,
+    "glyph_tall": 1
+   },
+   "kbrl": {
+    "n": 169,
+    "cst_short": 169,
+    "call_short": 169,
+    "glyph_short": 166,
+    "glyph_unsure": 2,
+    "glyph_tall": 1
+   }
+  },
+  "plain:ဏှ": {
+   "dd": {
+    "n": 386,
+    "cst_short": 386,
+    "call_short": 378,
+    "glyph_short": 324,
+    "call_other": 8,
+    "glyph_unsure": 45,
+    "glyph_tall": 17
+   },
+   "kbrl": {
+    "n": 380,
+    "cst_short": 380,
+    "call_short": 374,
+    "glyph_short": 360,
+    "glyph_unsure": 16,
+    "glyph_tall": 4,
+    "call_other": 6
+   }
+  },
+  "stack:န္တ": {
+   "dd": {
+    "n": 1204,
+    "cst_short": 1204,
+    "call_short": 1166,
+    "glyph_short": 926,
+    "glyph_unsure": 229,
+    "call_other": 38,
+    "glyph_tall": 49
+   },
+   "kbrl": {
+    "n": 1425,
+    "cst_short": 1425,
+    "call_short": 1400,
+    "glyph_short": 1287,
+    "glyph_unsure": 104,
+    "glyph_tall": 34,
+    "call_other": 25
+   }
+  },
+  "plain:ပ+ေ": {
+   "dd": {
+    "n": 429,
+    "cst_tall": 429,
+    "call_tall": 383,
+    "glyph_unsure": 79,
+    "glyph_tall": 334,
+    "call_other": 46,
+    "glyph_short": 16
+   },
+   "kbrl": {
+    "n": 566,
+    "cst_tall": 566,
+    "call_tall": 520,
+    "glyph_tall": 525,
+    "glyph_unsure": 33,
+    "call_other": 46,
+    "glyph_short": 8
+   }
+  },
+  "plain:စ": {
+   "dd": {
+    "n": 991,
+    "cst_short": 991,
+    "call_short": 978,
+    "glyph_short": 775,
+    "glyph_unsure": 183,
+    "glyph_tall": 33,
+    "call_other": 13
+   },
+   "kbrl": {
+    "n": 1074,
+    "cst_short": 1074,
+    "call_short": 1067,
+    "glyph_short": 862,
+    "glyph_unsure": 128,
+    "glyph_tall": 84,
+    "call_other": 7
+   }
+  },
+  "plain:ဉ": {
+   "dd": {
+    "n": 642,
+    "cst_short": 642,
+    "call_short": 637,
+    "glyph_unsure": 218,
+    "glyph_short": 234,
+    "glyph_tall": 190,
+    "call_other": 5
+   },
+   "kbrl": {
+    "n": 695,
+    "cst_short": 695,
+    "call_short": 687,
+    "glyph_tall": 189,
+    "glyph_short": 392,
+    "glyph_unsure": 114,
+    "call_other": 8
+   }
+  },
+  "stack:ဒ္ဓ+ေ": {
+   "dd": {
+    "n": 217,
+    "cst_tall": 217,
+    "call_other": 62,
+    "glyph_tall": 167,
+    "call_tall": 155,
+    "glyph_unsure": 26,
+    "glyph_short": 24
+   },
+   "kbrl": {
+    "n": 261,
+    "cst_tall": 261,
+    "call_other": 69,
+    "glyph_tall": 244,
+    "call_tall": 192,
+    "glyph_short": 8,
+    "glyph_unsure": 9
+   }
+  },
+  "plain:လျ": {
+   "dd": {
+    "n": 140,
+    "cst_short": 140,
+    "call_short": 137,
+    "glyph_short": 110,
+    "glyph_unsure": 23,
+    "call_other": 3,
+    "glyph_tall": 7
+   },
+   "kbrl": {
+    "n": 170,
+    "cst_short": 170,
+    "call_short": 165,
+    "glyph_short": 164,
+    "call_other": 5,
+    "glyph_unsure": 6
+   }
+  },
+  "plain:ည+ေ": {
+   "dd": {
+    "n": 364,
+    "cst_short": 364,
+    "call_short": 362,
+    "glyph_short": 309,
+    "glyph_unsure": 46,
+    "glyph_tall": 9,
+    "call_other": 2
+   },
+   "kbrl": {
+    "n": 296,
+    "cst_short": 296,
+    "call_short": 296,
+    "glyph_short": 287,
+    "glyph_unsure": 5,
+    "glyph_tall": 4
+   }
+  },
+  "stack:ပ္ပ": {
+   "dd": {
+    "n": 489,
+    "cst_tall": 489,
+    "call_tall": 488,
+    "glyph_tall": 317,
+    "glyph_unsure": 147,
+    "glyph_short": 25,
+    "call_other": 1
+   },
+   "kbrl": {
+    "n": 545,
+    "cst_tall": 545,
+    "call_tall": 544,
+    "glyph_unsure": 136,
+    "glyph_tall": 394,
+    "glyph_short": 15,
+    "call_other": 1
+   }
+  },
+  "stack:ဒ္ဓ": {
+   "dd": {
+    "n": 478,
+    "cst_tall": 478,
+    "call_tall": 465,
+    "glyph_unsure": 75,
+    "glyph_tall": 380,
+    "call_other": 13,
+    "glyph_short": 23
+   },
+   "kbrl": {
+    "n": 646,
+    "cst_tall": 646,
+    "call_tall": 639,
+    "glyph_tall": 561,
+    "glyph_unsure": 56,
+    "glyph_short": 29,
+    "call_other": 7
+   }
+  },
+  "plain:ဂ": {
+   "dd": {
+    "n": 1287,
+    "cst_tall": 1287,
+    "call_tall": 1114,
+    "glyph_unsure": 289,
+    "glyph_tall": 945,
+    "call_other": 173,
+    "glyph_short": 53
+   },
+   "kbrl": {
+    "n": 1600,
+    "cst_tall": 1600,
+    "call_tall": 1404,
+    "glyph_tall": 1412,
+    "call_other": 196,
+    "glyph_unsure": 171,
+    "glyph_short": 17
+   }
+  },
+  "stack:လ္လ": {
+   "dd": {
+    "n": 123,
+    "cst_short": 123,
+    "call_short": 121,
+    "glyph_unsure": 28,
+    "glyph_short": 92,
+    "glyph_tall": 3,
+    "call_other": 2
+   },
+   "kbrl": {
+    "n": 167,
+    "cst_short": 167,
+    "call_short": 167,
+    "glyph_short": 154,
+    "glyph_unsure": 9,
+    "glyph_tall": 4
+   }
+  },
+  "stack:ဗ္ဘ": {
+   "dd": {
+    "n": 81,
+    "cst_short": 81,
+    "call_short": 80,
+    "glyph_short": 63,
+    "glyph_unsure": 14,
+    "call_other": 1,
+    "glyph_tall": 4
+   },
+   "kbrl": {
+    "n": 137,
+    "cst_short": 137,
+    "call_short": 136,
+    "glyph_short": 134,
+    "glyph_tall": 2,
+    "call_other": 1,
+    "glyph_unsure": 1
+   }
+  },
+  "stack:ဏ္ဍ": {
+   "dd": {
+    "n": 62,
+    "cst_short": 62,
+    "call_short": 61,
+    "glyph_short": 52,
+    "glyph_unsure": 9,
+    "call_other": 1,
+    "glyph_tall": 1
+   },
+   "kbrl": {
+    "n": 83,
+    "cst_short": 83,
+    "call_short": 83,
+    "glyph_unsure": 10,
+    "glyph_short": 73
+   }
+  },
+  "stack:စ္ဆ+ေ": {
+   "dd": {
+    "n": 33,
+    "cst_short": 33,
+    "call_short": 26,
+    "glyph_short": 24,
+    "call_other": 7,
+    "glyph_unsure": 9
+   },
+   "kbrl": {
+    "n": 55,
+    "cst_short": 55,
+    "call_short": 46,
+    "glyph_short": 51,
+    "call_other": 9,
+    "glyph_unsure": 4
+   }
+  },
+  "plain:ခ": {
+   "dd": {
+    "n": 407,
+    "cst_tall": 407,
+    "call_tall": 398,
+    "glyph_tall": 313,
+    "glyph_unsure": 78,
+    "glyph_short": 16,
+    "call_other": 9
+   },
+   "kbrl": {
+    "n": 540,
+    "cst_tall": 540,
+    "call_tall": 525,
+    "glyph_tall": 460,
+    "glyph_unsure": 77,
+    "call_other": 15,
+    "glyph_short": 3
+   }
+  },
+  "plain:ဂျ": {
+   "dd": {
+    "n": 2,
+    "cst_short": 2,
+    "call_short": 2,
+    "glyph_short": 2
+   },
+   "kbrl": {
+    "n": 5,
+    "cst_short": 5,
+    "call_short": 5,
+    "glyph_short": 5
+   }
+  },
+  "plain:ဒွ": {
+   "dd": {
+    "n": 96,
+    "cst_short": 96,
+    "call_other": 47,
+    "glyph_short": 8,
+    "call_tall": 47,
+    "glyph_tall": 68,
+    "glyph_unsure": 20,
+    "call_short": 2
+   },
+   "kbrl": {
+    "n": 139,
+    "cst_short": 139,
+    "call_tall": 65,
+    "glyph_tall": 89,
+    "glyph_short": 8,
+    "call_other": 74,
+    "glyph_unsure": 42
+   }
+  },
+  "stack:ဉ္စ": {
+   "dd": {
+    "n": 52,
+    "cst_short": 52,
+    "call_short": 51,
+    "glyph_short": 36,
+    "glyph_unsure": 15,
+    "call_other": 1,
+    "glyph_tall": 1
+   },
+   "kbrl": {
+    "n": 93,
+    "cst_short": 93,
+    "call_short": 93,
+    "glyph_tall": 2,
+    "glyph_short": 80,
+    "glyph_unsure": 11
+   }
+  },
+  "plain:ထ+ေ": {
+   "dd": {
+    "n": 111,
+    "cst_short": 111,
+    "call_short": 108,
+    "glyph_short": 93,
+    "glyph_unsure": 18,
+    "call_other": 3
+   },
+   "kbrl": {
+    "n": 96,
+    "cst_short": 96,
+    "call_short": 96,
+    "glyph_short": 92,
+    "glyph_unsure": 4
+   }
+  },
+  "plain:သွ": {
+   "dd": {
+    "n": 187,
+    "cst_short": 187,
+    "call_other": 15,
+    "glyph_short": 152,
+    "call_short": 172,
+    "glyph_unsure": 30,
+    "glyph_tall": 5
+   },
+   "kbrl": {
+    "n": 207,
+    "cst_short": 207,
+    "call_short": 194,
+    "glyph_short": 193,
+    "glyph_unsure": 12,
+    "call_other": 13,
+    "glyph_tall": 2
+   }
+  },
+  "plain:ဇ+ေ": {
+   "dd": {
+    "n": 152,
+    "cst_short": 152,
+    "call_short": 152,
+    "glyph_short": 135,
+    "glyph_unsure": 9,
+    "glyph_tall": 8
+   },
+   "kbrl": {
+    "n": 109,
+    "cst_short": 109,
+    "call_short": 109,
+    "glyph_short": 104,
+    "glyph_unsure": 5
+   }
+  },
+  "stack:စ္စ": {
+   "dd": {
+    "n": 302,
+    "cst_short": 302,
+    "call_short": 298,
+    "glyph_short": 215,
+    "glyph_unsure": 69,
+    "call_other": 4,
+    "glyph_tall": 18
+   },
+   "kbrl": {
+    "n": 382,
+    "cst_short": 382,
+    "call_short": 377,
+    "glyph_short": 324,
+    "glyph_unsure": 38,
+    "call_other": 5,
+    "glyph_tall": 20
+   }
+  },
+  "stack:ဂ္ဂ+ေ": {
+   "dd": {
+    "n": 219,
+    "cst_tall": 219,
+    "call_tall": 209,
+    "glyph_tall": 176,
+    "glyph_unsure": 31,
+    "call_other": 10,
+    "glyph_short": 12
+   },
+   "kbrl": {
+    "n": 219,
+    "cst_tall": 219,
+    "call_tall": 212,
+    "glyph_tall": 201,
+    "glyph_short": 8,
+    "glyph_unsure": 10,
+    "call_other": 7
+   }
+  },
+  "stack:ဟ္မ": {
+   "dd": {
+    "n": 66,
+    "cst_short": 66,
+    "call_short": 66,
+    "glyph_unsure": 16,
+    "glyph_short": 49,
+    "glyph_tall": 1
+   },
+   "kbrl": {
+    "n": 88,
+    "cst_short": 88,
+    "call_short": 88,
+    "glyph_short": 84,
+    "glyph_unsure": 3,
+    "glyph_tall": 1
+   }
+  },
+  "plain:ဂြ+ေ": {
+   "dd": {
+    "n": 24,
+    "cst_short": 24,
+    "call_other": 5,
+    "glyph_short": 6,
+    "call_short": 19,
+    "glyph_unsure": 18
+   },
+   "kbrl": {
+    "n": 16,
+    "cst_short": 16,
+    "call_short": 16,
+    "glyph_short": 7,
+    "glyph_tall": 6,
+    "glyph_unsure": 3
+   }
+  },
+  "plain:ဗ+ေ": {
+   "dd": {
+    "n": 191,
+    "cst_short": 191,
+    "call_short": 180,
+    "glyph_unsure": 63,
+    "glyph_short": 117,
+    "call_other": 11,
+    "glyph_tall": 11
+   },
+   "kbrl": {
+    "n": 161,
+    "cst_short": 161,
+    "call_short": 160,
+    "glyph_short": 92,
+    "glyph_unsure": 59,
+    "glyph_tall": 10,
+    "call_other": 1
+   }
+  },
+  "plain:ဠ": {
+   "dd": {
+    "n": 160,
+    "cst_short": 160,
+    "call_short": 160,
+    "glyph_short": 110,
+    "glyph_unsure": 27,
+    "glyph_tall": 23
+   },
+   "kbrl": {
+    "n": 236,
+    "cst_short": 236,
+    "call_short": 236,
+    "glyph_short": 181,
+    "glyph_unsure": 12,
+    "glyph_tall": 43
+   }
+  },
+  "stack:ဉ္ဇ": {
+   "dd": {
+    "n": 32,
+    "cst_short": 32,
+    "call_short": 32,
+    "glyph_tall": 6,
+    "glyph_short": 22,
+    "glyph_unsure": 4
+   },
+   "kbrl": {
+    "n": 49,
+    "cst_short": 49,
+    "call_short": 49,
+    "glyph_short": 42,
+    "glyph_tall": 1,
+    "glyph_unsure": 6
+   }
+  },
+  "plain:ယျ+ေ": {
+   "dd": {
+    "n": 152,
+    "cst_short": 152,
+    "call_short": 152,
+    "glyph_unsure": 21,
+    "glyph_short": 127,
+    "glyph_tall": 4
+   },
+   "kbrl": {
+    "n": 230,
+    "cst_short": 230,
+    "call_short": 230,
+    "glyph_unsure": 13,
+    "glyph_short": 215,
+    "glyph_tall": 2
+   }
+  },
+  "stack:သ္မ": {
+   "dd": {
+    "n": 482,
+    "cst_short": 482,
+    "call_short": 476,
+    "glyph_short": 422,
+    "glyph_unsure": 50,
+    "call_other": 6,
+    "glyph_tall": 10
+   },
+   "kbrl": {
+    "n": 527,
+    "cst_short": 527,
+    "call_short": 522,
+    "glyph_short": 520,
+    "glyph_unsure": 6,
+    "call_other": 5,
+    "glyph_tall": 1
+   }
+  },
+  "kinzi:င်္ခ": {
+   "dd": {
+    "n": 600,
+    "cst_tall": 600,
+    "call_tall": 593,
+    "glyph_tall": 335,
+    "glyph_short": 94,
+    "glyph_unsure": 171,
+    "call_other": 7
+   },
+   "kbrl": {
+    "n": 682,
+    "cst_tall": 682,
+    "call_tall": 677,
+    "glyph_unsure": 134,
+    "glyph_tall": 514,
+    "glyph_short": 34,
+    "call_other": 5
+   }
+  },
+  "stack:ဏ္ဍ+ေ": {
+   "dd": {
+    "n": 45,
+    "cst_short": 45,
+    "call_short": 45,
+    "glyph_short": 41,
+    "glyph_unsure": 3,
+    "glyph_tall": 1
+   },
+   "kbrl": {
+    "n": 106,
+    "cst_short": 106,
+    "call_short": 106,
+    "glyph_short": 103,
+    "glyph_tall": 3
+   }
+  },
+  "stack:န္ဓ+ေ": {
+   "dd": {
+    "n": 198,
+    "cst_short": 198,
+    "call_short": 196,
+    "glyph_short": 157,
+    "call_other": 2,
+    "glyph_unsure": 26,
+    "glyph_tall": 15
+   },
+   "kbrl": {
+    "n": 389,
+    "cst_short": 389,
+    "call_short": 388,
+    "glyph_short": 354,
+    "glyph_unsure": 27,
+    "glyph_tall": 8,
+    "call_other": 1
+   }
+  },
+  "plain:ဠှ+ေ": {
+   "dd": {
+    "n": 24,
+    "cst_short": 24,
+    "call_short": 24,
+    "glyph_short": 20,
+    "glyph_unsure": 2,
+    "glyph_tall": 2
+   },
+   "kbrl": {
+    "n": 27,
+    "cst_short": 27,
+    "call_short": 27,
+    "glyph_short": 26,
+    "glyph_unsure": 1
+   }
+  },
+  "stack:တ္ထ+ေ": {
+   "dd": {
+    "n": 110,
+    "cst_short": 110,
+    "call_short": 108,
+    "glyph_short": 101,
+    "glyph_unsure": 9,
+    "call_other": 2
+   },
+   "kbrl": {
+    "n": 158,
+    "cst_short": 158,
+    "call_short": 155,
+    "glyph_short": 152,
+    "call_other": 3,
+    "glyph_tall": 4,
+    "glyph_unsure": 2
+   }
+  },
+  "stack:န္ဒ": {
+   "dd": {
+    "n": 42,
+    "cst_short": 42,
+    "call_short": 41,
+    "glyph_short": 34,
+    "call_other": 1,
+    "glyph_unsure": 6,
+    "glyph_tall": 2
+   },
+   "kbrl": {
+    "n": 39,
+    "cst_short": 39,
+    "call_short": 38,
+    "glyph_short": 35,
+    "glyph_unsure": 1,
+    "glyph_tall": 3,
+    "call_other": 1
+   }
+  },
+  "stack:ဗ္ဘ+ေ": {
+   "dd": {
+    "n": 12,
+    "cst_short": 12,
+    "call_short": 11,
+    "glyph_unsure": 4,
+    "glyph_short": 7,
+    "call_other": 1,
+    "glyph_tall": 1
+   },
+   "kbrl": {
+    "n": 23,
+    "cst_short": 23,
+    "call_short": 23,
+    "glyph_short": 23
+   }
+  },
+  "stack:ဗ္ဗ+ေ": {
+   "dd": {
+    "n": 300,
+    "cst_short": 300,
+    "call_short": 297,
+    "glyph_unsure": 65,
+    "glyph_short": 209,
+    "glyph_tall": 26,
+    "call_other": 3
+   },
+   "kbrl": {
+    "n": 465,
+    "cst_short": 465,
+    "call_short": 464,
+    "glyph_short": 418,
+    "glyph_unsure": 33,
+    "glyph_tall": 14,
+    "call_other": 1
+   }
+  },
+  "stack:က္က+ေ": {
+   "dd": {
+    "n": 208,
+    "cst_short": 208,
+    "call_other": 23,
+    "glyph_short": 177,
+    "call_short": 185,
+    "glyph_tall": 3,
+    "glyph_unsure": 28
+   },
+   "kbrl": {
+    "n": 211,
+    "cst_short": 211,
+    "call_short": 198,
+    "glyph_short": 202,
+    "glyph_tall": 2,
+    "call_other": 13,
+    "glyph_unsure": 7
+   }
+  },
+  "kinzi:င်္ဂ": {
+   "dd": {
+    "n": 123,
+    "cst_tall": 123,
+    "call_tall": 113,
+    "glyph_tall": 74,
+    "glyph_short": 17,
+    "call_other": 10,
+    "glyph_unsure": 32
+   },
+   "kbrl": {
+    "n": 118,
+    "cst_tall": 118,
+    "call_tall": 110,
+    "glyph_unsure": 29,
+    "glyph_tall": 84,
+    "glyph_short": 5,
+    "call_other": 8
+   }
+  },
+  "stack:က္ခ+ေ": {
+   "dd": {
+    "n": 131,
+    "cst_tall": 131,
+    "call_short": 130,
+    "glyph_short": 109,
+    "glyph_unsure": 16,
+    "glyph_tall": 6,
+    "call_tall": 1
+   },
+   "kbrl": {
+    "n": 175,
+    "cst_tall": 175,
+    "call_short": 175,
+    "glyph_short": 166,
+    "glyph_unsure": 8,
+    "glyph_tall": 1
+   }
+  },
+  "stack:မ္ဘ": {
+   "dd": {
+    "n": 59,
+    "cst_short": 59,
+    "call_short": 47,
+    "glyph_short": 35,
+    "call_other": 12,
+    "glyph_tall": 13,
+    "glyph_unsure": 11
+   },
+   "kbrl": {
+    "n": 53,
+    "cst_short": 53,
+    "call_short": 53,
+    "glyph_short": 40,
+    "glyph_unsure": 4,
+    "glyph_tall": 9
+   }
+  },
+  "plain:ဋ": {
+   "dd": {
+    "n": 89,
+    "cst_short": 89,
+    "call_short": 87,
+    "glyph_short": 63,
+    "glyph_unsure": 22,
+    "glyph_tall": 4,
+    "call_other": 2
+   },
+   "kbrl": {
+    "n": 88,
+    "cst_short": 88,
+    "call_short": 86,
+    "glyph_short": 87,
+    "call_other": 2,
+    "glyph_unsure": 1
+   }
+  },
+  "plain:စ+ေ": {
+   "dd": {
+    "n": 141,
+    "cst_short": 141,
+    "call_short": 137,
+    "glyph_short": 115,
+    "glyph_unsure": 26,
+    "call_other": 4
+   },
+   "kbrl": {
+    "n": 178,
+    "cst_short": 178,
+    "call_short": 178,
+    "glyph_short": 168,
+    "glyph_unsure": 8,
+    "glyph_tall": 2
+   }
+  },
+  "plain:ဋ+ေ": {
+   "dd": {
+    "n": 27,
+    "cst_short": 27,
+    "call_short": 27,
+    "glyph_short": 20,
+    "glyph_unsure": 5,
+    "glyph_tall": 2
+   },
+   "kbrl": {
+    "n": 26,
+    "cst_short": 26,
+    "call_short": 26,
+    "glyph_short": 26
+   }
+  },
+  "plain:တျ": {
+   "dd": {
+    "n": 21,
+    "cst_short": 21,
+    "call_short": 21,
+    "glyph_short": 18,
+    "glyph_unsure": 3
+   },
+   "kbrl": {
+    "n": 20,
+    "cst_short": 20,
+    "call_short": 20,
+    "glyph_short": 18,
+    "glyph_tall": 1,
+    "glyph_unsure": 1
+   }
+  },
+  "stack:မ္ပ": {
+   "dd": {
+    "n": 51,
+    "cst_tall": 51,
+    "call_short": 41,
+    "glyph_short": 40,
+    "glyph_unsure": 10,
+    "call_other": 10,
+    "glyph_tall": 1
+   },
+   "kbrl": {
+    "n": 73,
+    "cst_tall": 73,
+    "call_short": 62,
+    "glyph_short": 68,
+    "call_other": 10,
+    "glyph_unsure": 4,
+    "call_tall": 1,
+    "glyph_tall": 1
+   }
+  },
+  "stack:ဒ္ဒ": {
+   "dd": {
+    "n": 15,
+    "cst_short": 15,
+    "call_tall": 15,
+    "glyph_tall": 11,
+    "glyph_short": 2,
+    "glyph_unsure": 2
+   },
+   "kbrl": {
+    "n": 31,
+    "cst_short": 31,
+    "call_tall": 31,
+    "glyph_tall": 27,
+    "glyph_unsure": 4
+   }
+  },
+  "plain:နွ": {
+   "dd": {
+    "n": 36,
+    "cst_short": 36,
+    "call_short": 33,
+    "glyph_short": 28,
+    "call_other": 3,
+    "glyph_unsure": 8
+   },
+   "kbrl": {
+    "n": 22,
+    "cst_short": 22,
+    "call_short": 22,
+    "glyph_short": 19,
+    "glyph_unsure": 3
+   }
+  },
+  "stack:ပ္ပ+ေ": {
+   "dd": {
+    "n": 66,
+    "cst_tall": 66,
+    "call_tall": 51,
+    "glyph_tall": 53,
+    "call_other": 15,
+    "glyph_unsure": 11,
+    "glyph_short": 2
+   },
+   "kbrl": {
+    "n": 93,
+    "cst_tall": 93,
+    "call_tall": 81,
+    "glyph_unsure": 11,
+    "glyph_tall": 78,
+    "call_other": 12,
+    "glyph_short": 4
+   }
+  },
+  "stack:မ္ဗ+ေ": {
+   "dd": {
+    "n": 50,
+    "cst_short": 50,
+    "call_short": 50,
+    "glyph_short": 14,
+    "glyph_tall": 18,
+    "glyph_unsure": 18
+   },
+   "kbrl": {
+    "n": 138,
+    "cst_short": 138,
+    "call_short": 138,
+    "glyph_short": 114,
+    "glyph_unsure": 21,
+    "glyph_tall": 3
+   }
+  },
+  "kinzi:င်္ဃ+ေ": {
+   "dd": {
+    "n": 141,
+    "cst_short": 141,
+    "call_short": 139,
+    "glyph_short": 121,
+    "glyph_unsure": 17,
+    "call_other": 2,
+    "glyph_tall": 3
+   },
+   "kbrl": {
+    "n": 156,
+    "cst_short": 156,
+    "call_short": 156,
+    "glyph_short": 154,
+    "glyph_tall": 2
+   }
+  },
+  "plain:ဖ": {
+   "dd": {
+    "n": 56,
+    "cst_short": 56,
+    "call_short": 55,
+    "glyph_short": 45,
+    "glyph_unsure": 9,
+    "call_other": 1,
+    "glyph_tall": 2
+   },
+   "kbrl": {
+    "n": 103,
+    "cst_short": 103,
+    "call_short": 102,
+    "glyph_short": 97,
+    "glyph_tall": 3,
+    "glyph_unsure": 3,
+    "call_other": 1
+   }
+  },
+  "kinzi:င်္ဃ": {
+   "dd": {
+    "n": 97,
+    "cst_short": 97,
+    "call_short": 97,
+    "glyph_short": 77,
+    "glyph_unsure": 16,
+    "glyph_tall": 4
+   },
+   "kbrl": {
+    "n": 110,
+    "cst_short": 110,
+    "call_short": 109,
+    "glyph_short": 98,
+    "glyph_tall": 9,
+    "call_other": 1,
+    "glyph_unsure": 3
+   }
+  },
+  "plain:ဒြ+ေ": {
+   "dd": {
+    "n": 7,
+    "cst_short": 7,
+    "call_short": 7,
+    "glyph_unsure": 3,
+    "glyph_short": 4
+   }
+  },
+  "plain:ဖ+ေ": {
+   "dd": {
+    "n": 87,
+    "cst_short": 87,
+    "call_short": 87,
+    "glyph_unsure": 47,
+    "glyph_short": 35,
+    "glyph_tall": 5
+   },
+   "kbrl": {
+    "n": 141,
+    "cst_short": 141,
+    "call_short": 141,
+    "glyph_tall": 57,
+    "glyph_short": 59,
+    "glyph_unsure": 25
+   }
+  },
+  "kinzi:င်္က+ေ": {
+   "dd": {
+    "n": 24,
+    "cst_short": 24,
+    "call_short": 24,
+    "glyph_unsure": 4,
+    "glyph_short": 19,
+    "glyph_tall": 1
+   },
+   "kbrl": {
+    "n": 20,
+    "cst_short": 20,
+    "call_short": 20,
+    "glyph_short": 19,
+    "glyph_unsure": 1
+   }
+  },
+  "stack:မ္ဘ+ေ": {
+   "dd": {
+    "n": 26,
+    "cst_short": 26,
+    "call_short": 26,
+    "glyph_tall": 8,
+    "glyph_short": 11,
+    "glyph_unsure": 7
+   },
+   "kbrl": {
+    "n": 57,
+    "cst_short": 57,
+    "call_short": 57,
+    "glyph_short": 43,
+    "glyph_unsure": 5,
+    "glyph_tall": 9
+   }
+  },
+  "plain:ဉှ+ေ": {
+   "dd": {
+    "n": 1,
+    "cst_short": 1,
+    "call_short": 1,
+    "glyph_short": 1
+   },
+   "kbrl": {
+    "n": 3,
+    "cst_short": 3,
+    "call_short": 3,
+    "glyph_short": 3
+   }
+  },
+  "plain:ဌ+ေ": {
+   "dd": {
+    "n": 5,
+    "cst_short": 5,
+    "call_short": 5,
+    "glyph_unsure": 2,
+    "glyph_short": 3
+   },
+   "kbrl": {
+    "n": 7,
+    "cst_short": 7,
+    "call_short": 7,
+    "glyph_short": 6,
+    "glyph_unsure": 1
+   }
+  },
+  "stack:လ္လ+ေ": {
+   "dd": {
+    "n": 13,
+    "cst_short": 13,
+    "call_short": 13,
+    "glyph_short": 5,
+    "glyph_unsure": 6,
+    "glyph_tall": 2
+   },
+   "kbrl": {
+    "n": 29,
+    "cst_short": 29,
+    "call_short": 29,
+    "glyph_short": 25,
+    "glyph_tall": 3,
+    "glyph_unsure": 1
+   }
+  },
+  "stack:ဒ္ဒ+ေ": {
+   "dd": {
+    "n": 5,
+    "cst_short": 5,
+    "call_tall": 4,
+    "glyph_tall": 4,
+    "glyph_unsure": 1,
+    "call_other": 1
+   },
+   "kbrl": {
+    "n": 8,
+    "cst_short": 8,
+    "call_tall": 8,
+    "glyph_tall": 7,
+    "glyph_short": 1
+   }
+  },
+  "plain:ဝှ": {
+   "dd": {
+    "n": 9,
+    "cst_short": 9,
+    "call_tall": 8,
+    "glyph_tall": 4,
+    "glyph_short": 1,
+    "call_other": 1,
+    "glyph_unsure": 4
+   },
+   "kbrl": {
+    "n": 46,
+    "cst_short": 46,
+    "call_tall": 39,
+    "glyph_tall": 35,
+    "call_other": 7,
+    "glyph_unsure": 9,
+    "glyph_short": 2
+   }
+  },
+  "plain:ယွ": {
+   "dd": {
+    "n": 20,
+    "cst_short": 20,
+    "call_short": 20,
+    "glyph_short": 16,
+    "glyph_tall": 1,
+    "glyph_unsure": 3
+   },
+   "kbrl": {
+    "n": 26,
+    "cst_short": 26,
+    "call_short": 26,
+    "glyph_short": 24,
+    "glyph_unsure": 2
+   }
+  },
+  "stack:မ္ဗ": {
+   "dd": {
+    "n": 7,
+    "cst_short": 7,
+    "call_short": 7,
+    "glyph_short": 7
+   },
+   "kbrl": {
+    "n": 2,
+    "cst_short": 2,
+    "call_short": 2,
+    "glyph_short": 2
+   }
+  },
+  "plain:ကျ": {
+   "dd": {
+    "n": 14,
+    "cst_short": 14,
+    "call_short": 14,
+    "glyph_short": 9,
+    "glyph_unsure": 2,
+    "glyph_tall": 3
+   },
+   "kbrl": {
+    "n": 25,
+    "cst_short": 25,
+    "call_short": 25,
+    "glyph_short": 19,
+    "glyph_unsure": 6
+   }
+  },
+  "plain:ဠှ": {
+   "dd": {
+    "n": 15,
+    "cst_short": 15,
+    "call_short": 15,
+    "glyph_short": 14,
+    "glyph_unsure": 1
+   },
+   "kbrl": {
+    "n": 19,
+    "cst_short": 19,
+    "call_short": 19,
+    "glyph_short": 17,
+    "glyph_tall": 2
+   }
+  },
+  "kinzi:င်္ခ+ေ": {
+   "dd": {
+    "n": 2,
+    "cst_tall": 2,
+    "call_tall": 2,
+    "glyph_short": 1,
+    "glyph_tall": 1
+   }
+  },
+  "stack:န္ထ": {
+   "dd": {
+    "n": 19,
+    "cst_short": 19,
+    "call_short": 18,
+    "glyph_short": 15,
+    "glyph_unsure": 4,
+    "call_other": 1
+   },
+   "kbrl": {
+    "n": 28,
+    "cst_short": 28,
+    "call_short": 27,
+    "glyph_short": 26,
+    "glyph_unsure": 1,
+    "call_other": 1,
+    "glyph_tall": 1
+   }
+  },
+  "plain:ဝှ+ေ": {
+   "dd": {
+    "n": 3,
+    "cst_short": 3,
+    "call_tall": 2,
+    "glyph_tall": 2,
+    "call_other": 1,
+    "glyph_unsure": 1
+   },
+   "kbrl": {
+    "n": 4,
+    "cst_short": 4,
+    "call_tall": 4,
+    "glyph_tall": 3,
+    "glyph_short": 1
+   }
+  },
+  "stack:ဉ္ဇ+ေ": {
+   "dd": {
+    "n": 2,
+    "cst_short": 2,
+    "call_short": 2,
+    "glyph_short": 2
+   },
+   "kbrl": {
+    "n": 1,
+    "cst_short": 1,
+    "call_short": 1,
+    "glyph_short": 1
+   }
+  },
+  "plain:ဏှ+ေ": {
+   "dd": {
+    "n": 11,
+    "cst_short": 11,
+    "call_other": 1,
+    "glyph_unsure": 1,
+    "call_short": 10,
+    "glyph_short": 10
+   },
+   "kbrl": {
+    "n": 16,
+    "cst_short": 16,
+    "call_other": 1,
+    "glyph_short": 16,
+    "call_short": 15
+   }
+  },
+  "plain:ကွ": {
+   "dd": {
+    "n": 5,
+    "cst_short": 5,
+    "call_short": 5,
+    "glyph_short": 4,
+    "glyph_unsure": 1
+   }
+  },
+  "stack:ဏ္ဌ": {
+   "dd": {
+    "n": 16,
+    "cst_short": 16,
+    "call_short": 16,
+    "glyph_short": 13,
+    "glyph_tall": 1,
+    "glyph_unsure": 2
+   },
+   "kbrl": {
+    "n": 32,
+    "cst_short": 32,
+    "call_short": 32,
+    "glyph_short": 32
+   }
+  },
+  "plain:ယှ+ေ": {
+   "dd": {
+    "n": 4,
+    "cst_short": 4,
+    "call_short": 4,
+    "glyph_short": 4
+   },
+   "kbrl": {
+    "n": 14,
+    "cst_short": 14,
+    "call_short": 14,
+    "glyph_short": 13,
+    "glyph_unsure": 1
+   }
+  },
+  "plain:ဆ": {
+   "dd": {
+    "n": 42,
+    "cst_short": 42,
+    "call_short": 41,
+    "glyph_short": 38,
+    "glyph_unsure": 4,
+    "call_other": 1
+   },
+   "kbrl": {
+    "n": 44,
+    "cst_short": 44,
+    "call_short": 44,
+    "glyph_short": 41,
+    "glyph_unsure": 3
+   }
+  },
+  "plain:ဗျ+ေ": {
+   "dd": {
+    "n": 6,
+    "cst_short": 6,
+    "call_short": 6,
+    "glyph_short": 5,
+    "glyph_unsure": 1
+   }
+  },
+  "kinzi:င်္က": {
+   "dd": {
+    "n": 40,
+    "cst_short": 40,
+    "call_short": 40,
+    "glyph_short": 35,
+    "glyph_unsure": 5
+   },
+   "kbrl": {
+    "n": 41,
+    "cst_short": 41,
+    "call_short": 41,
+    "glyph_short": 38,
+    "glyph_unsure": 1,
+    "glyph_tall": 2
+   }
+  },
+  "plain:ဒျ": {
+   "dd": {
+    "n": 1,
+    "cst_short": 1,
+    "call_short": 1,
+    "glyph_short": 1
+   }
+  },
+  "stack:န္တွ": {
+   "dd": {
+    "n": 3,
+    "cst_short": 3,
+    "call_short": 3,
+    "glyph_short": 3
+   },
+   "kbrl": {
+    "n": 5,
+    "cst_short": 5,
+    "call_short": 5,
+    "glyph_short": 5
+   }
+  },
+  "stack:ဇ္ဇ+ေ": {
+   "dd": {
+    "n": 13,
+    "cst_short": 13,
+    "call_short": 13,
+    "glyph_unsure": 5,
+    "glyph_short": 8
+   },
+   "kbrl": {
+    "n": 19,
+    "cst_short": 19,
+    "call_short": 19,
+    "glyph_short": 16,
+    "glyph_unsure": 3
+   }
+  },
+  "stack:န္ထ+ေ": {
+   "dd": {
+    "n": 31,
+    "cst_short": 31,
+    "call_short": 27,
+    "glyph_short": 29,
+    "glyph_unsure": 2,
+    "call_other": 4
+   },
+   "kbrl": {
+    "n": 32,
+    "cst_short": 32,
+    "call_short": 29,
+    "glyph_short": 29,
+    "glyph_unsure": 1,
+    "call_other": 3,
+    "glyph_tall": 2
+   }
+  },
+  "kinzi:င်္ဂ+ေ": {
+   "dd": {
+    "n": 2,
+    "cst_tall": 2,
+    "call_tall": 2,
+    "glyph_tall": 2
+   },
+   "kbrl": {
+    "n": 21,
+    "cst_tall": 21,
+    "call_tall": 20,
+    "glyph_tall": 20,
+    "glyph_unsure": 1,
+    "call_other": 1
+   }
+  },
+  "stack:ပ္ဖ": {
+   "dd": {
+    "n": 14,
+    "cst_short": 14,
+    "call_tall": 13,
+    "glyph_tall": 8,
+    "glyph_unsure": 5,
+    "glyph_short": 1,
+    "call_other": 1
+   },
+   "kbrl": {
+    "n": 17,
+    "cst_short": 17,
+    "call_tall": 15,
+    "glyph_tall": 14,
+    "call_other": 2,
+    "glyph_unsure": 3
+   }
+  },
+  "stack:ဏ္ဌ+ေ": {
+   "dd": {
+    "n": 2,
+    "cst_short": 2,
+    "call_short": 2,
+    "glyph_short": 2
+   }
+  },
+  "stack:ပ္ဖ+ေ": {
+   "dd": {
+    "n": 4,
+    "cst_short": 4,
+    "call_tall": 3,
+    "glyph_tall": 3,
+    "call_other": 1,
+    "glyph_unsure": 1
+   },
+   "kbrl": {
+    "n": 5,
+    "cst_short": 5,
+    "call_tall": 5,
+    "glyph_tall": 5
+   }
+  },
+  "plain:ခွ": {
+   "dd": {
+    "n": 23,
+    "cst_short": 23,
+    "call_tall": 19,
+    "glyph_tall": 18,
+    "glyph_unsure": 3,
+    "glyph_short": 2,
+    "call_other": 4
+   },
+   "kbrl": {
+    "n": 23,
+    "cst_short": 23,
+    "call_tall": 21,
+    "glyph_tall": 21,
+    "glyph_unsure": 2,
+    "call_other": 2
+   }
+  },
+  "stack:က္လ": {
+   "dd": {
+    "n": 13,
+    "cst_short": 13,
+    "call_short": 13,
+    "glyph_unsure": 2,
+    "glyph_short": 11
+   },
+   "kbrl": {
+    "n": 2,
+    "cst_short": 2,
+    "call_short": 2,
+    "glyph_short": 1,
+    "glyph_unsure": 1
+   }
+  },
+  "stack:သ္တ+ေ": {
+   "dd": {
+    "n": 2,
+    "cst_short": 2,
+    "call_other": 1,
+    "glyph_short": 2,
+    "call_short": 1
+   }
+  },
+  "stack:ဉ္စ+ေ": {
+   "dd": {
+    "n": 4,
+    "cst_short": 4,
+    "call_short": 4,
+    "glyph_short": 3,
+    "glyph_unsure": 1
+   },
+   "kbrl": {
+    "n": 3,
+    "cst_short": 3,
+    "call_short": 3,
+    "glyph_short": 3
+   }
+  },
+  "plain:မျ": {
+   "dd": {
+    "n": 4,
+    "cst_short": 4,
+    "call_short": 4,
+    "glyph_unsure": 1,
+    "glyph_short": 3
+   },
+   "kbrl": {
+    "n": 3,
+    "cst_short": 3,
+    "call_short": 3,
+    "glyph_short": 3
+   }
+  },
+  "plain:ယှ": {
+   "kbrl": {
+    "n": 7,
+    "cst_short": 7,
+    "call_short": 7,
+    "glyph_short": 7
+   },
+   "dd": {
+    "n": 1,
+    "cst_short": 1,
+    "call_short": 1,
+    "glyph_short": 1
+   }
+  },
+  "plain:သျ": {
+   "kbrl": {
+    "n": 2,
+    "cst_short": 2,
+    "call_short": 2,
+    "glyph_short": 2
+   },
+   "dd": {
+    "n": 1,
+    "cst_short": 1,
+    "call_short": 1,
+    "glyph_short": 1
+   }
+  },
+  "plain:ဒြ": {
+   "kbrl": {
+    "n": 4,
+    "cst_short": 4,
+    "call_short": 4,
+    "glyph_short": 3,
+    "glyph_tall": 1
+   },
+   "dd": {
+    "n": 1,
+    "cst_short": 1,
+    "call_short": 1,
+    "glyph_tall": 1
+   }
+  },
+  "stack:ဏ္ဏ": {
+   "kbrl": {
+    "n": 1,
+    "cst_short": 1,
+    "call_short": 1,
+    "glyph_short": 1
+   }
+  },
+  "plain:ဟွ": {
+   "kbrl": {
+    "n": 2,
+    "cst_short": 2,
+    "call_short": 2,
+    "glyph_short": 2
+   },
+   "dd": {
+    "n": 2,
+    "cst_short": 2,
+    "call_short": 2,
+    "glyph_short": 2
+   }
+  },
+  "stack:ဒ္မ": {
+   "dd": {
+    "n": 1,
+    "cst_short": 1,
+    "call_tall": 1,
+    "glyph_tall": 1
+   }
+  },
+  "stack:သ္တ": {
+   "kbrl": {
+    "n": 3,
+    "cst_short": 3,
+    "call_short": 3,
+    "glyph_tall": 1,
+    "glyph_short": 1,
+    "glyph_unsure": 1
+   }
+  },
+  "stack:တ္ထျ": {
+   "kbrl": {
+    "n": 1,
+    "cst_short": 1,
+    "call_short": 1,
+    "glyph_short": 1
+   }
+  },
+  "stack:န္တျ": {
+   "kbrl": {
+    "n": 1,
+    "cst_short": 1,
+    "call_short": 1,
+    "glyph_short": 1
+   }
+  }
+ }
+}
