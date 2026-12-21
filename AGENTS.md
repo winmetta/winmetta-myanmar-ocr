@@ -86,3 +86,6 @@ VRI versus print (`aa_evidence.py`) must use `CST_MYMR_RAW`, never the corrected
   check on the message (`just install` installs them). CI job `checks` (`.github/workflows/ci.yml`) runs the same on every file plus
   a compile check, a full-history secret scan and a Conventional Commits check of the PR title and commits; `just check` runs it locally.
   The default branch ruleset requires `checks`. Never bypass hooks unless the user asks.
+- **Dependency updates.** `.github/dependabot.yml` opens monthly PRs (05:00 Pacific): one grouped PR for minor and patch Python
+  updates (`uv`, prefix `chore(deps)`), one for GitHub Actions (prefix `ci`); majors come as separate PRs. Dependabot does not read
+  `mise.toml` or `.python-version`, so the Python, uv and just pins are checked by hand (verify the latest version at its source).
