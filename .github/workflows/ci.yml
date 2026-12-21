@@ -42,6 +42,8 @@ jobs:
         run: lefthook run pre-commit --all-files
       - name: The code compiles
         run: uv run python -m compileall -q src scripts
+      - name: The vri-aa-fix tests pass
+        run: cd tools/vri-aa-fix && python3 -m unittest discover -s tests -t .
       # The hook only scans what is staged, so scan the whole history here.
       - name: Scan the git history for secrets
         run: gitleaks git --redact --no-banner

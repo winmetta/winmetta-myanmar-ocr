@@ -18,7 +18,7 @@ PLATFORM = _env_path("WINMETTA_PLATFORM", WORKSPACE / "winmetta-platform")
 LEGACY_FONTS = _env_path("WINMETTA_LEGACY_FONTS", WORKSPACE / "myanmar-burmese-legacy-fonts")
 # The Myanmar-script directory of a VipassanaTech/tipitaka-xml checkout (Pali in Myanmar script), as VRI wrote it.
 CST_MYMR_RAW = _env_path("TIPITAKA_XML_MYMR", WORKSPACE / "tipitaka-xml" / "mymr")
-# Local copy with the tall/short aa corrections applied (built by winmetta-vri-aa-fix `apply`; never published,
+# Local copy with the tall/short aa corrections applied (built by `just vri-fixed`, tools/vri-aa-fix; never published,
 # VRI's licence does not allow redistribution). Used as ground truth by default when it exists; the analysis of
 # VRI versus print (aa_evidence.py) must keep using CST_MYMR_RAW.
 CST_MYMR_FIXED = _env_path("TIPITAKA_XML_MYMR_FIXED", Path(__file__).resolve().parents[2] / "data" / "vri-mymr-aa-fixed")
