@@ -1,0 +1,10 @@
+{
+  "tessdata@ced78752cc61322fb554c280d13360b35b8684e4/mya.traineddata": "615514ebd4766c757e5587ee9cc0c9d9b2e727dc957098cb249936a560a99242",
+  "tessdata@ced78752cc61322fb554c280d13360b35b8684e4/script/Myanmar.traineddata": "78f95e6033824b7c197a099e9fdef55e0742146619d822c9b8d81f933f2b27df",
+  "tessdata_best@e12c65a915945e4c28e237a9b52bc4a8f39a0cec/mya.traineddata": "629dc3ab7adf4321f329d99f8c737d920308df7519734e36277b773c24df0699",
+  "tessdata_best@e12c65a915945e4c28e237a9b52bc4a8f39a0cec/script/Myanmar.traineddata": "c02833fe1c7abffe4a208d88ef7e1b503bdff816ae050151599e78bb6ec9ac42",
+  "tessdata_fast@87416418657359cb625c412a48b6e1d6d41c29bd/mya.traineddata": "02aa6c25cfe9e583fa7b5d4131eac948f962308983f0f397df077dea58212b03",
+  "tessdata_fast@87416418657359cb625c412a48b6e1d6d41c29bd/script/Myanmar.traineddata": "78f95e6033824b7c197a099e9fdef55e0742146619d822c9b8d81f933f2b27df",
+  "ppocr-det/PP-OCRv6_small_det_onnx@28fe5895c24fd108c19eb3e8479f4ab385fbfc62/inference.onnx": "d73e0058b7a8086bbd57f3d10b8bcd4ff95363f67e06e2762b5e814fe9c9410e",
+  "ppocr-det/PP-OCRv6_small_det_onnx@28fe5895c24fd108c19eb3e8479f4ab385fbfc62/inference.yml": "193f435274bf9f0b5f71a929bbfbcf148282df7e633b34e7c373e8f44741b516"
+}

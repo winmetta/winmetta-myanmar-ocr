@@ -1,0 +1,77 @@
+# AGENTS.md: winmetta-myanmar-ocr
+
+Read the workspace `AGENTS.md` first (`../AGENTS.md`); this file only adds what is specific to this repo.
+
+## What this is
+
+A benchmark, and later a fine-tuning workspace, for Burmese OCR with Tesseract. Goal: an OCR that reads
+Burmese in **Unicode, Zawgyi and Win Innwa fonts** (older Dhamma books), offline in the browser and online.
+Today it benchmarks the six official Tesseract Burmese models (`mya` and `script/Myanmar` from
+`tessdata`, `tessdata_fast`, `tessdata_best`) on synthetic pages. Fine-tuning comes next.
+
+## Layout
+
+- `src/winmetta_myanmar_ocr/`: `paths.py` (where sibling checkouts live), `fonts.py` (the 12 fonts),
+  `models.py` (pinned downloads, checksums in `models.lock.json`), `corpus.py` (seeded text sample),
+  `legacy.py` + `scripts/convert.mjs` (conversion with winmetta-platform's converter), `render.py`
+  (Chrome drawing, scan degradation, manifest), `run.py` (tesseract), `report.py` (CER), `cli.py`.
+- `data/`: everything generated, git-ignored. Rebuild with `just bench`.
+- `real.py`, `data/real-src/<name>/book.pdf` (PDFs downloaded by hand from the Dhamma Library, git-ignored) and
+  `data/real/`: real pages. A Zawgyi PDF with a text layer gives line crops with automatic truth (`NAME.json`).
+  Scans get `NAME.png` + `NAME.draft.txt` (best-model OCR, NOT truth); a person corrects it and saves `NAME.txt`.
+  `just align-cst` makes line crops with automatic truth for scanned Pali pages by aligning the draft with CST
+  (`align.py`, font kind `real-scan-pali`).
+  Only `NAME.txt` and `NAME.json` enter the benchmark (`just import-real`, `just real-status`, then `just render run report`).
+
+## Analyses (`docs/analyses/`)
+
+Finished analyses are kept in `docs/analyses/YYYY-MM-DD-topic/` (README, report, tables, small data, scripts as run, HTML), indexed in
+`docs/analyses/README.md`. Add a folder for each new analysis (Myanmar-language correctness, OCR improvement). Keep scans, crops and other `data/` content out.
+The first one is the tall/short aa study (`aa_evidence.py`, `aa_pack.py`, `scripts/aa_dict_contexts.py`, `scripts/aa_hypotheses.py`; `just aa-*` recipes).
+
+## Labeling tool (`label.py`)
+
+Gets human-verified text for real line crops, to train and fairly test a recognizer.
+`just label-prepare` finds lines on the 9 scan pages (PP-OCR detector, `scripts/page_detect.py` run in
+`data/pylaia-env`), drafts each with Tesseract `best:mya` and PyLaia, and orders the queue by engine disagreement.
+`just label-serve` runs a loopback-only page on **port 6030** (this repo's range starts at 6030; the workspace
+port table in `.github` does not list it yet) and `just label-stop` stops it. Labels append to
+`data/label/labels.jsonl` with `label_source` (`human-verified`, `human-corrected` or `discarded`); `just label-export`
+writes PyLaia files to `data/label/export/`.
+
+- The train/test split is by page and frozen in `data/label/splits.json`. Never train on `test`, and never
+  move a page between splits after labeling starts.
+- Drafts are never labels. No text from Google services (Cloud Vision, Gemini) goes into labels: their terms
+  restrict training on the output. Benchmarking against them is fine.
+- Characters outside the PyLaia `syms.txt` are skipped on export and reported; a new symbol means a new output
+  size, so it cannot fine-tune the current checkpoint.
+
+## KBRL scan pilot (`scripts/kbrl_pilot.py`)
+
+The private repo `winmetta-platform-private` keeps 80 scanned Tipitaka Pali PDFs (KBRL Sixth Synod and
+DhammaDownload 2010, see its `docs/dhamma-resources.md`) in `download/.cache/dhamma-books/`. They are image-only.
+The pilot reads KBRL volume `000001.pdf` read-only, aligns 20 seeded pages with `vin01m.mul.xml` using `align.py`, and
+writes only to `data/kbrl-pilot/`. Never copy those PDFs, their page images or line crops into a repo, and do not
+publish a model or data from them until the rights are checked (KBRL labels online access non-commercial).
+
+## Inputs from other checkouts (override with env vars, see `paths.py`)
+
+`winmetta-platform` (converter and Burmese posts), `myanmar-burmese-legacy-fonts` (all fonts),
+`tipitaka-xml/mymr` (Pali in Myanmar script). Read-only: never write into them.
+
+## Rules
+
+- **Unicode is the product.** OCR output for Win Metta is always Unicode. Zawgyi and Win Innwa only appear
+  as input fonts. Never write new Win Metta text in a legacy encoding.
+- **Truth is honest.** Legacy truth text comes only from `@winmetta/myanmar-convert`; an item the encoding
+  cannot express exactly is skipped for that font, never approximated.
+- **Fonts and licences.** Several legacy fonts say "personal use" or have no licence. They are used here to
+  draw test images on a developer's machine. Do not commit fonts, generated images or models, and do not
+  publish a model trained on them until the licences are checked (see `myanmar-burmese-legacy-fonts/README.md`).
+- **Reproducible.** Sampling is seeded (`corpus.SEED`), models are pinned to commits. Say so in results.
+- **Drafts are not truth.** Never copy a `.draft.txt` to `.txt` without a person checking it against the page image,
+  or the benchmark scores the model against itself.
+- **Synthetic is not real.** Scores on drawn pages are an upper bound. Add real scans to `data/real/` before
+  deciding anything about accuracy.
+- Work through the `github-pr-workflow` skill. Python is checked by running `just bench` on a small subset;
+  there is no test suite yet.
