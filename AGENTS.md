@@ -59,6 +59,13 @@ publish a model or data from them until the rights are checked (KBRL labels onli
 `winmetta-platform` (converter and Burmese posts), `myanmar-burmese-legacy-fonts` (all fonts),
 `tipitaka-xml/mymr` (Pali in Myanmar script). Read-only: never write into them.
 
+**Pali ground truth is the corrected copy.** `paths.CST_MYMR` is `data/vri-mymr-aa-fixed/` when it exists (VRI's text with the
+tall ါ / short ာ corrections applied, git-ignored, never to be published: VRI's licence does not allow redistribution),
+else the raw `tipitaka-xml/mymr`. Build it with the `winmetta-vri-aa-fix` tool (`python3 -m vri_aa_fix apply
+../tipitaka-xml/mymr data/vri-mymr-aa-fixed`; verified rules only) and rebuild it when the rules change. Analysis of
+VRI versus print (`aa_evidence.py`) must use `CST_MYMR_RAW`, never the corrected copy. Env vars: `TIPITAKA_XML_MYMR` (raw),
+`TIPITAKA_XML_MYMR_FIXED` (corrected).
+
 ## Rules
 
 - **Unicode is the product.** OCR output for Win Metta is always Unicode. Zawgyi and Win Innwa only appear
