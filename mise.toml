@@ -1,0 +1,7 @@
+# Tool versions for this repo, read by mise (https://mise.jdx.dev/).
+# Also needed, not pinned here: Google Chrome (renders the test images), the tesseract command
+# line tool (`mise use -g tesseract` or Homebrew) and Node (the converter in winmetta-platform).
+[tools]
+python = "3.13"
+uv = "latest"
+just = "latest"

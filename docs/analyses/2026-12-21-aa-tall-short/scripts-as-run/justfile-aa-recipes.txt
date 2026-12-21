@@ -1,0 +1,43 @@
+# Tall ါ vs short ာ evidence from the printed Pali Tipitaka scans (private repo cache, read only). Writes only under data/aa-evidence/.
+# Which CST files does each scan volume hold? Needs poppler, tesseract, the best model and the sibling tipitaka-xml and winmetta-platform-private checkouts.
+[group('aa-evidence')]
+aa-probe:
+    uv run python -m winmetta_myanmar_ocr.aa_evidence probe
+
+# Sample pages of every volume, align with CST and record each aa sign (seeded). Option: --pages N (per volume), --tag NAME (a second sample), --only kbrl/000001 ...
+[group('aa-evidence')]
+aa-collect *args:
+    uv run python -m winmetta_myanmar_ocr.aa_evidence collect {{args}}
+
+# Count tall/short by context in the modern Myanmar-authored Pali dictionaries (needs zstd and the pali-myanmar-dictionaries checkout).
+[group('aa-evidence')]
+aa-dict:
+    uv run python scripts/aa_dict_contexts.py
+
+# Glyph check, evidence table (data/aa-evidence/evidence-table.md) and the review pack (data/aa-evidence/pack/).
+[group('aa-evidence')]
+aa-pack:
+    uv run python -m winmetta_myanmar_ocr.aa_pack build
+
+# Serve the review pack at http://127.0.0.1:6031/pack/ (loopback only). Runs until Ctrl-C or `just aa-pack-stop`.
+[group('aa-evidence')]
+aa-pack-serve:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    cd data/aa-evidence
+    python3 -m http.server 6031 --bind 127.0.0.1 &
+    echo $! > serve.pid
+    trap 'kill $! 2>/dev/null; rm -f serve.pid' EXIT
+    wait
+
+# Stop the review-pack server this repo started (by pidfile; touches no other process).
+[group('aa-evidence')]
+aa-pack-stop:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    if [ -f data/aa-evidence/serve.pid ]; then kill "$(cat data/aa-evidence/serve.pid)" 2>/dev/null || true; rm -f data/aa-evidence/serve.pid; echo stopped; else echo "no pidfile"; fi
+
+# Test the third-party (Gemini) claims against the print: writes data/aa-evidence/hypotheses.md and pack/hypotheses.html. Run after `just aa-pack` and `just aa-dict`.
+[group('aa-evidence')]
+aa-hypotheses:
+    uv run python scripts/aa_hypotheses.py
