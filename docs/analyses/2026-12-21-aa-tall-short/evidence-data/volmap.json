@@ -1343,7 +1343,7 @@
   "pages": 0,
   "files": [],
   "scores": {},
-  "error": "Command '['pdfinfo', '/Users/alo/winmetta/winmetta-platform-private/download/.cache/dhamma-books/Tipitaka Pali (2010 Catalog)/dhammadownload.com/04-1-TiPiTaKa-MuLaPanNarThaParLi(2010).pdf']' returned "
+  "error": "CalledProcessError (unreadable PDF)"
  },
  "kbrl/000040": {
   "family": "kbrl",

@@ -108,7 +108,7 @@ def probe_volume(job):
         return _probe_volume(job)
     except Exception as e:  # unreadable PDF (the 2010 Mulapannasa one is known to be)
         fam, vol, pdf = job
-        return {"family": fam, "volume": vol, "pdf": str(pdf.relative_to(BOOKS)), "pages": 0, "files": [], "scores": {}, "error": str(e)[:200]}
+        return {"family": fam, "volume": vol, "pdf": str(pdf.relative_to(BOOKS)), "pages": 0, "files": [], "scores": {}, "error": type(e).__name__ + " (unreadable PDF)"}
 
 
 def _probe_volume(job):
@@ -245,7 +245,7 @@ def _process_page(job):
 
 
 def cmd_probe(a):
-    OUT.mkdir(exist_ok=True)
+    OUT.mkdir(parents=True, exist_ok=True)
     done = json.loads(VOLMAP.read_text()) if VOLMAP.exists() else {}
     jobs = [v for v in volumes() if f"{v[0]}/{v[1]}" not in done]
     with mp.Pool(a.workers) as pool:
