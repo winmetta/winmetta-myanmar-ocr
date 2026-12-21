@@ -38,8 +38,8 @@ CONSONANTS = set(chr(c) for c in range(0x1000, 0x1022)) | set(chr(c) for c in ra
 MIN_SIMILARITY = 0.7
 
 
-def cst_book(filename: str) -> str:
-    xml = (CST_MYMR / filename).read_bytes().decode("utf-16")
+def cst_book(filename: str, directory=None) -> str:
+    xml = ((directory or CST_MYMR) / filename).read_bytes().decode("utf-16")
     xml = re.sub(r"<note>.*?</note>", " ", xml, flags=re.S)
     paras = [re.sub(r"<[^>]+>", " ", m) for m in re.findall(r"<p\b[^>]*>(.*?)</p>", xml, flags=re.S)]
     return re.sub(r"\s+", " ", " ".join(paras)).strip()

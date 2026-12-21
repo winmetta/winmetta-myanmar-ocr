@@ -27,7 +27,7 @@ from rapidfuzz.distance import Levenshtein
 
 from . import models
 from .align import align_page, cst_book
-from .paths import CST_MYMR, DATA, TESSERACT, WORKSPACE
+from .paths import CST_MYMR_RAW, DATA, TESSERACT, WORKSPACE
 
 BOOKS = WORKSPACE / "winmetta-platform-private/download/.cache/dhamma-books"
 FAMILIES = {
@@ -81,7 +81,7 @@ def ocr_lines_hocr(png: Path, tessdata_dir) -> list[dict]:
 
 @functools.lru_cache(maxsize=2)
 def cst_compact(files: tuple[str, ...]):
-    cst = " ".join(cst_book(f) for f in files)
+    cst = " ".join(cst_book(f, CST_MYMR_RAW) for f in files)
     compact, index = [], []
     for i, ch in enumerate(cst):
         if not ch.isspace():
@@ -92,7 +92,7 @@ def cst_compact(files: tuple[str, ...]):
 
 @functools.lru_cache(maxsize=1)
 def all_mul() -> dict[str, str]:
-    return {p.name: re.sub(r"\s+", "", cst_book(p.name)) for p in sorted(CST_MYMR.glob("*.mul.xml"))}
+    return {p.name: re.sub(r"\s+", "", cst_book(p.name, CST_MYMR_RAW)) for p in sorted(CST_MYMR_RAW.glob("*.mul.xml"))}
 
 
 def volumes() -> list[tuple[str, str, Path]]:
