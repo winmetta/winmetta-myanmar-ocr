@@ -82,3 +82,7 @@ VRI versus print (`aa_evidence.py`) must use `CST_MYMR_RAW`, never the corrected
   deciding anything about accuracy.
 - Work through the `github-pr-workflow` skill. Python is checked by running `just bench` on a small subset;
   there is no test suite yet.
+- **Hooks and CI.** `lefthook.yml` runs ruff (real errors only), actionlint and gitleaks on commit and a Conventional Commits
+  check on the message (`just install` installs them). CI job `checks` (`.github/workflows/ci.yml`) runs the same on every file plus
+  a compile check, a full-history secret scan and a Conventional Commits check of the PR title and commits; `just check` runs it locally.
+  The default branch ruleset requires `checks`. Never bypass hooks unless the user asks.

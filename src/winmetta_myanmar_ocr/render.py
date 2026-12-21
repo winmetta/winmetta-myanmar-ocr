@@ -17,7 +17,7 @@ from PIL import Image, ImageChops, ImageFilter
 from . import corpus, real
 from .fonts import FONTS, Font
 from .legacy import convert_batch
-from .paths import CORPUS_DIR, IMAGES_DIR, REAL_DIR
+from .paths import CORPUS_DIR, IMAGES_DIR
 
 PARA_WIDTH = 38  # code points per drawn line in a paragraph (Unicode count)
 LINE_PX, PARA_PX = 44, 34

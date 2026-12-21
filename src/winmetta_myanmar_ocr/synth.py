@@ -13,7 +13,7 @@ import re
 import unicodedata
 from pathlib import Path
 
-from PIL import Image, ImageOps
+from PIL import Image
 
 from . import corpus
 from .fonts import FONTS

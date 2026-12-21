@@ -17,10 +17,11 @@ default:
     echo
     just --list --unsorted --list-heading '' --list-prefix '  '
 
-# Install locked Python dependencies (uv sync).
+# Install locked Python dependencies (uv sync) and the git hooks (lefthook install, when lefthook is available).
 [group('setup')]
 install:
     uv sync --locked
+    command -v lefthook >/dev/null && lefthook install || echo "lefthook not found: run 'mise use -g lefthook' to get the git hooks"
 
 # Download the six official Tesseract Burmese models into data/models/, pinned to commits and checksummed. Needs network.
 [group('benchmark')]
@@ -139,3 +140,18 @@ aa-pack-stop:
 [group('aa-evidence')]
 aa-hypotheses:
     uv run python scripts/aa_hypotheses.py
+
+# Lint: real Python errors (ruff, see pyproject.toml), GitHub Actions workflows (actionlint) and a secret scan of staged changes (gitleaks).
+[group('quality')]
+lint:
+    uvx ruff@0.17.8 check src scripts
+    actionlint
+    gitleaks git --staged --redact --no-banner
+
+# Everything CI runs, in CI's order: locked install, hooks on every file, compile, secret scan of the whole history.
+[group('quality')]
+check:
+    uv sync --locked
+    lefthook run pre-commit --all-files
+    uv run python -m compileall -q src scripts
+    gitleaks git --redact --no-banner

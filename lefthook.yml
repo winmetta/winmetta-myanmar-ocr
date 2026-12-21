@@ -1,0 +1,27 @@
+# Git hooks, run by lefthook (https://lefthook.dev). Install once per clone: `lefthook install` (or `just install`).
+# They use tools installed with mise (gitleaks, actionlint) and uv (ruff). Skip once with `git commit --no-verify`
+# only when the user asks. CI (.github/workflows/ci.yml, job `checks`) runs the same checks on every file.
+
+pre-commit:
+  parallel: true
+  commands:
+    # Real errors only (see [tool.ruff] in pyproject.toml).
+    ruff:
+      glob: "*.py"
+      run: uvx ruff@0.17.8 check {staged_files}
+    # Lint GitHub Actions workflows (syntax, expressions, shell steps).
+    actionlint:
+      glob: ".github/workflows/*.{yml,yaml}"
+      run: actionlint {staged_files}
+    # Block commits that contain secrets (tokens, keys, passwords).
+    gitleaks:
+      run: gitleaks git --staged --redact
+
+# Commit messages follow Conventional Commits: <type>(<optional scope>): <description>
+commit-msg:
+  skip:
+    - merge
+    - rebase
+  commands:
+    conventional-commits:
+      run: scripts/conventional-commit.sh {1}
