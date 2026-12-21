@@ -23,6 +23,16 @@ install:
     uv sync --locked
     command -v lefthook >/dev/null && lefthook install || echo "lefthook not found: run 'mise use -g lefthook' to get the git hooks"
 
+# Build data/vri-mymr-aa-fixed/ from the sibling tipitaka-xml/mymr: VRI's Pali text with the tall ါ / short ာ corrections (decided, settled and accepted rules). Never written into tipitaka-xml, never to be published. Option: a different source folder.
+[group('setup')]
+vri-fixed src="../tipitaka-xml/mymr":
+    cd tools/vri-aa-fix && python3 -m vri_aa_fix apply "../../{{src}}" ../../data/vri-mymr-aa-fixed
+
+# Run the unit tests of tools/vri-aa-fix (standard library only).
+[group('setup')]
+test-vri-aa-fix:
+    cd tools/vri-aa-fix && python3 -m unittest discover -s tests -t .
+
 # Download the six official Tesseract Burmese models into data/models/, pinned to commits and checksummed. Needs network.
 [group('benchmark')]
 fetch:

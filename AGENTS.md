@@ -61,8 +61,7 @@ publish a model or data from them until the rights are checked (KBRL labels onli
 
 **Pali ground truth is the corrected copy.** `paths.CST_MYMR` is `data/vri-mymr-aa-fixed/` when it exists (VRI's text with the
 tall ါ / short ာ corrections applied, git-ignored, never to be published: VRI's licence does not allow redistribution),
-else the raw `tipitaka-xml/mymr`. Build it with the `winmetta-vri-aa-fix` tool (`python3 -m vri_aa_fix apply
-../tipitaka-xml/mymr data/vri-mymr-aa-fixed`; verified rules only) and rebuild it when the rules change. Analysis of
+else the raw `tipitaka-xml/mymr`. Build it with `just vri-fixed` (the `tools/vri-aa-fix/` tool, decided, settled and accepted rules only) and rebuild it when the rules change. Analysis of
 VRI versus print (`aa_evidence.py`) must use `CST_MYMR_RAW`, never the corrected copy. Env vars: `TIPITAKA_XML_MYMR` (raw),
 `TIPITAKA_XML_MYMR_FIXED` (corrected).
 
