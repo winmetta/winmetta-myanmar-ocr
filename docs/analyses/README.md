@@ -6,4 +6,4 @@ Keep: report, tables, small data files, the scripts as run, and any HTML. Never 
 | Date | Folder | Topic |
 |---|---|---|
 | 2026-12-21 | [2026-12-21-aa-tall-short](2026-12-21-aa-tall-short/README.md) | Tall ါ vs short ာ in the printed Pali Tipiṭaka (KBRL and DhammaDownload scans): evidence for the spelling rules |
-| 2026-12-21 | [2026-12-21-nga-burmese-prose](2026-12-21-nga-burmese-prose/README.md) | Plain င + aa sign (ငါ tall or ငာ short) in Burmese prose: OCR of two scanned books and a Zawgyi text layer, review pack |
+| 2026-12-21 | [2026-12-21-nga-burmese-prose](2026-12-21-nga-burmese-prose/README.md) | Plain င + aa sign (ငါ tall or ငာ short) in Burmese prose: OCR of six Burmese books, their text layers, review pack |

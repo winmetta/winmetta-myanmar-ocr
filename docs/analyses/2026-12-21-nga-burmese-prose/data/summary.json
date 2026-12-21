@@ -1,0 +1,97 @@
+{
+ "glyph_classifier": {
+  "nissaya-parajika": {
+   "controls_tall": 2911,
+   "controls_short": 3610,
+   "train": 4792,
+   "test": 1729,
+   "heldout_accuracy": 0.9318,
+   "confident_fraction": 0.851,
+   "accuracy_when_confident": 0.9667,
+   "tall_as_short": 71,
+   "short_as_tall": 47,
+   "pages": 396,
+   "aa_signs": 34019
+  },
+  "prose-kachin-towns": {
+   "controls_tall": 294,
+   "controls_short": 223,
+   "train": 412,
+   "test": 105,
+   "heldout_accuracy": 0.9048,
+   "confident_fraction": 0.895,
+   "accuracy_when_confident": 0.9681,
+   "tall_as_short": 7,
+   "short_as_tall": 3,
+   "pages": 38,
+   "aa_signs": 2107
+  },
+  "constitution-2008": {
+   "controls_tall": 810,
+   "controls_short": 1326,
+   "train": 1484,
+   "test": 652,
+   "heldout_accuracy": 0.9018,
+   "confident_fraction": 0.856,
+   "accuracy_when_confident": 0.9409,
+   "tall_as_short": 36,
+   "short_as_tall": 28,
+   "pages": 363,
+   "aa_signs": 12996
+  },
+  "mhyaw-lin-chet": {
+   "controls_tall": 1068,
+   "controls_short": 1028,
+   "train": 1494,
+   "test": 602,
+   "heldout_accuracy": 0.8056,
+   "confident_fraction": 0.664,
+   "accuracy_when_confident": 0.87,
+   "tall_as_short": 49,
+   "short_as_tall": 68,
+   "pages": 78,
+   "aa_signs": 10051
+  },
+  "shwe-gyin-nikaya": {
+   "controls_tall": 1422,
+   "controls_short": 1773,
+   "train": 2542,
+   "test": 653,
+   "heldout_accuracy": 0.9433,
+   "confident_fraction": 0.905,
+   "accuracy_when_confident": 0.9662,
+   "tall_as_short": 13,
+   "short_as_tall": 24,
+   "pages": 138,
+   "aa_signs": 14909
+  },
+  "sape-wutsan-3": {
+   "controls_tall": 722,
+   "controls_short": 498,
+   "train": 1105,
+   "test": 115,
+   "heldout_accuracy": 0.9478,
+   "confident_fraction": 0.904,
+   "accuracy_when_confident": 0.9519,
+   "tall_as_short": 4,
+   "short_as_tall": 2,
+   "pages": 43,
+   "aa_signs": 5488
+  }
+ },
+ "nga_groups": {
+  "ငA": 477,
+  "ငAး": 294,
+  "ငှA": 66,
+  "ငြAး": 128,
+  "ငေA": 6,
+  "ငA့": 28,
+  "ငြA": 28,
+  "ငွေA": 2,
+  "ငြေA": 2,
+  "ငျA": 5,
+  "ငှAး": 16,
+  "ငျေA": 1,
+  "ငျAး": 1
+ }
+}
