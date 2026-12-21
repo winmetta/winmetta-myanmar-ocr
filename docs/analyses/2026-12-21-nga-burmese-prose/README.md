@@ -28,22 +28,24 @@ provisional. This analysis looks for print evidence in Burmese prose. It reports
 | `evidence-data/deviations.md` | every plain head where the OCR reading differs from the modern rule (short contexts of 10 or so characters of OCR text, no images) |
 | `evidence-data/summary.json` | glyph-check accuracy and group counts |
 | `evidence-data/poetry-text-layer.jsonl` | the 249 text-layer examples (page, short Unicode context, text-layer call, Tesseract call) |
-| `scripts-as-run/` | the three scripts exactly as run (they live in `scripts/` of the repo) |
+| `scripts-as-run/` | the five scripts exactly as run (they live in `scripts/` of the repo) |
 | `download-request.md` | the four extra books (downloaded after the Tech Lead said yes) |
 | `evidence-data/textlayer.json` | text-layer counts and short Unicode contexts for the four extra books |
 
 ## Reproduce
 
-Needs `data/real-src/{nissaya-parajika,prose-kachin-towns,poetry-ngwe-taye}/book.pdf` (hand-downloaded, git-ignored), `poppler`, `tesseract` 5.x, `uv`, node and the winmetta-platform checkout.
+Needs `data/real-src/{nissaya-parajika,prose-kachin-towns,poetry-ngwe-taye}/book.pdf` (hand-downloaded, git-ignored), the four extra PDFs in `data/nga-prose-src/<name>/book.pdf` (URLs in [download-request.md](download-request.md)), `poppler`, `tesseract` 5.x, `uv`, node and the winmetta-platform checkout. `nga_pack.py` needs every book collected first.
 ```
 uv run python scripts/nga_collect.py --book nissaya-parajika --pages 1-396
 uv run python scripts/nga_collect.py --book prose-kachin-towns --pages 1-38
-uv run python scripts/nga_pack.py
-for b in constitution-2008 mhyaw-lin-chet shwe-gyin-nikaya sape-wutsan-3; do uv run python scripts/nga_collect.py --book $b --pages 1-424; done   # use each book's own page count
+uv run python scripts/nga_collect.py --book constitution-2008 --pages 1-424
+uv run python scripts/nga_collect.py --book mhyaw-lin-chet --pages 1-79
+uv run python scripts/nga_collect.py --book shwe-gyin-nikaya --pages 1-141
+uv run python scripts/nga_collect.py --book sape-wutsan-3 --pages 1-43
 uv run python scripts/nga_textlayer.py && uv run python scripts/nga_english.py
 uv run python scripts/nga_pack.py && uv run python scripts/nga_poetry.py && uv run python scripts/nga_pack.py   # last run links the poetry page
 ```
-Inputs at the time: models `tessdata_best@e12c65a9` (`models.lock.json`), the three PDFs as downloaded 2026-12-20.
+Inputs at the time: models `tessdata_best@e12c65a9` (`models.lock.json`), the three PDFs as downloaded 2026-12-20 and the four as downloaded 2026-12-21.
 
 ## Limits
 
