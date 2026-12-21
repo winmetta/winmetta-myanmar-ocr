@@ -26,7 +26,12 @@ install:
 # Build data/vri-mymr-aa-fixed/ from the sibling tipitaka-xml/mymr: VRI's Pali text with the tall ါ / short ာ corrections (decided, settled and accepted rules). Never written into tipitaka-xml, never to be published. Option: a different source folder.
 [group('setup')]
 vri-fixed src="../tipitaka-xml/mymr":
-    cd tools/vri-aa-fix && python3 -m vri_aa_fix apply "../../{{src}}" ../../data/vri-mymr-aa-fixed
+    #!/usr/bin/env bash
+    set -euo pipefail
+    src=$(realpath "{{src}}")
+    out="$PWD/data/vri-mymr-aa-fixed"
+    cd tools/vri-aa-fix
+    python3 -m vri_aa_fix apply "$src" "$out"
 
 # Run the unit tests of tools/vri-aa-fix (standard library only).
 [group('setup')]
@@ -158,10 +163,11 @@ lint:
     actionlint
     gitleaks git --staged --redact --no-banner
 
-# Everything CI runs, in CI's order: locked install, hooks on every file, compile, secret scan of the whole history.
+# Everything CI runs, in CI's order: locked install, hooks on every file, compile, vri-aa-fix tests, secret scan of the whole history.
 [group('quality')]
 check:
     uv sync --locked
     lefthook run pre-commit --all-files
     uv run python -m compileall -q src scripts
+    just test-vri-aa-fix
     gitleaks git --redact --no-banner
