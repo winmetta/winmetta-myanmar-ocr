@@ -48,11 +48,14 @@ writes PyLaia files to `data/label/export/`.
 
 ## KBRL scan pilot (`scripts/kbrl_pilot.py`)
 
-The private repo `winmetta-platform-private` keeps 80 scanned Tipitaka Pali PDFs (KBRL Sixth Synod and
-DhammaDownload 2010, see its `docs/dhamma-resources.md`) in `download/.cache/dhamma-books/`. They are image-only.
-The pilot reads KBRL volume `000001.pdf` read-only, aligns 20 seeded pages with `vin01m.mul.xml` using `align.py`, and
-writes only to `data/kbrl-pilot/`. Never copy those PDFs, their page images or line crops into a repo, and do not
-publish a model or data from them until the rights are checked (KBRL labels online access non-commercial).
+The private repo `winmetta-platform-private` keeps Tipitaka Pali PDFs (KBRL Sixth Synod scans and computer edition,
+DhammaDownload 2010 scans, see its `docs/dhamma-resources.md`) in `download/.cache/dhamma-books/`. They are image-only.
+The pilot reads the Pārājika volume from two KBRL sets read-only: the scan (`000001.pdf`, source `kbrl-scan`) and the
+computer edition (`004258.pdf`, source `kbrl-computer-edition`). It aligns 20 seeded pages of each with `vin01m.mul.xml`
+using `align.py`, records the source in each line's `.json`, reports yield per source, and writes only to
+`data/kbrl-pilot/`. The computer edition is clean typeset pages: use it as extra data, and keep its scores separate
+from real print. Never copy those PDFs, their page images or line crops into a repo, and do not publish a model or
+data from them until the rights are checked (KBRL labels online access non-commercial).
 
 ## Inputs from other checkouts (override with env vars, see `paths.py`)
 
