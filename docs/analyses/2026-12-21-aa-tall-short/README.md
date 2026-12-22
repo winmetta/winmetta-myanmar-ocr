@@ -8,7 +8,7 @@ Read [REPORT.md](REPORT.md) for the findings; this file says why and how, so the
 
 VRI/CST (the Myanmar-script Tipiṭaka text) and the printed Sixth Synod edition spell the aa sign differently in several contexts, and no published
 rule covers Pali stacks. The question was which sign the **print** uses in each context, so the rules can follow it.
-The Tech Lead decided several rules before and after seeing the evidence (listed in REPORT.md §2, §4, §12).
+The Tech Lead decided several rules before and after seeing the evidence (listed in REPORT.md §7).
 
 ## How (in order)
 
