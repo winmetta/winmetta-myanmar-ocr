@@ -48,7 +48,7 @@ _add(["plain/ခ", "plain/ဂ", "plain/ပ", "plain/ဝ"], TALL, SETTLED, "print
 # --- accepted: follows print ----------------------------------------------------------------
 _add(["stack/ဒ္ဓ", "stack/ပ္ပ", "stack/ဂ္ဂ", "kinzi/ခ", "kinzi/ဂ"], TALL, ACCEPTED, "print tall; VRI agrees")
 _add(["stack/န္ဓ", "plain/ဓ", "kinzi/ဃ", "kinzi/က"], SHORT, ACCEPTED, "print short; VRI agrees")
-# Every other stack listed in REPORT §3 / evidence-table.md as "accepted: follows print" (short in print).
+# Every other stack listed in REPORT §3 ("Where print and the VRI text agree") / evidence-table.md as "accepted: follows print" (short in print).
 _add(["stack/" + x for x in (
     "က္က က္လ စ္စ စ္ဆ ဇ္ဇ ဉ္စ ဉ္ဇ ဋ္ဌ ဏ္ဌ ဏ္ဍ တ္တ တ္ထ န္တ န္ထ န္ဒ န္န ဗ္ဗ ဗ္ဘ မ္ဗ မ္ဘ မ္မ လ္လ သ္မ ဟ္မ ဍ္ဎ").split()],
      SHORT, ACCEPTED, "print short (0 tall in thousands of examples); VRI agrees")
