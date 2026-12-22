@@ -14,7 +14,7 @@ from pathlib import Path
 
 from PIL import Image, ImageChops, ImageFilter
 
-from . import corpus, real
+from . import corpus, pilot, real
 from .fonts import FONTS, Font
 from .legacy import convert_batch
 from .paths import CORPUS_DIR, IMAGES_DIR
@@ -153,6 +153,7 @@ def build(fonts: list[Font] | None = None) -> Path:
         browser.close()
 
     manifest.extend(real.entries())  # real pages with trustworthy truth (see real.py)
+    manifest.extend(pilot.entries())  # KBRL pilot lines, if scripts/kbrl_pilot.py has been run
     out = CORPUS_DIR / "manifest.jsonl"
     out.write_text("".join(json.dumps(m, ensure_ascii=False) + "\n" for m in manifest), encoding="utf-8")
     print(f"wrote {len(manifest)} images ({skipped} item-font pairs skipped as not exactly expressible) -> {out}")

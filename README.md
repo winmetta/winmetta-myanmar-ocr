@@ -41,6 +41,11 @@ just render run report
 A Zawgyi PDF with a text layer gives real line crops with automatic truth. Scans only get a draft; correct
 `NAME.draft.txt` against the page image and save it as `NAME.txt` so the page counts in the benchmark.
 
+### KBRL pilot lines
+
+`uv run python scripts/kbrl_pilot.py` cuts Pali lines from two KBRL PDFs in the private repo's cache (see
+`AGENTS.md`). `just render run report` then scores them as `kbrl-scan-pali` and `computer-edition-pali`.
+
 ## Caveats
 
 Synthetic pages drawn from clean fonts are easier than real scans, so treat the scores as relative between

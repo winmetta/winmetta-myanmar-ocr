@@ -69,7 +69,11 @@ a perfect read, and above 100% is possible when a model adds a lot of junk.
   that kind. `real-zawgyi` is real lines cut from a Zawgyi PDF with automatic truth. `real-scan-pali` is lines from scanned Pali pages whose truth is the matching
   Tipitaka text found by alignment (automatic, with punctuation and line-edge differences, so use the
   punctuation-ignored table). `real-scan` pages appear only after a person has corrected their draft text
-  (see `just real-status`). `line` and `paragraph` are the
+  (see `just real-status`). `kbrl-scan-pali` and
+  `computer-edition-pali` are lines from the KBRL pilot (`scripts/kbrl_pilot.py`): the scanned print edition and the
+  clean computer edition, with automatic truth. Only lines where `best:mya` read at least 70% like the Tipitaka text
+  were kept, so these two rows favour that model. Line images are read with `--psm 7`, which returns nothing for
+  some legible lines and raises their CER. `line` and `paragraph` are the
   image kinds, `clean` and `scan` the variants (`scan` adds blur, skew, noise and JPEG).
 - **A cell** is the CER in % for that model on that group.
 

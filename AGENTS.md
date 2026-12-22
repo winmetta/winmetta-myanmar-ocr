@@ -53,7 +53,8 @@ DhammaDownload 2010 scans, see its `docs/dhamma-resources.md`) in `download/.cac
 The pilot reads the Pārājika volume from two KBRL sets read-only: the scan (`000001.pdf`, source `kbrl-scan`) and the
 computer edition (`004258.pdf`, source `kbrl-computer-edition`). It aligns 20 seeded pages of each with `vin01m.mul.xml`
 using `align.py`, records the source in each line's `.json`, reports yield per source, and writes only to
-`data/kbrl-pilot/`. The computer edition is clean typeset pages: use it as extra data, and keep its scores separate
+`data/kbrl-pilot/`. `just render run report` then scores those lines (`pilot.py`, font kinds `kbrl-scan-pali` and
+`computer-edition-pali`). The computer edition is clean typeset pages: use it as extra data, and keep its scores separate
 from real print. Never copy those PDFs, their page images or line crops into a repo, and do not publish a model or
 data from them until the rights are checked (KBRL labels online access non-commercial).
 
