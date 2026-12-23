@@ -265,7 +265,8 @@ function show() {
   stats();
   const it = order[pos];
   if (!it) { $('where').textContent = 'Nothing left in this view.'; $('img').removeAttribute('src'); $('text').value = ''; return; }
-  $('where').textContent = `${it.page} · ${it.id.split('-l').pop()} · ${it.split} · engines differ ${Math.round(it.disagreement * 100)}%` + (labels[it.id] ? (labels[it.id].status === 'discarded' ? ' · marked not a text line' : ` · already ${labels[it.id].status}`) : '');
+  // position in the whole queue, so it stays the same however many lines are hidden
+  $('where').textContent = `${items.findIndex(x => x.id === it.id) + 1} of ${items.length} · ${it.page} · ${it.id.split('-l').pop()} · ${it.split} · engines differ ${Math.round(it.disagreement * 100)}%` + (labels[it.id] ? (labels[it.id].status === 'discarded' ? ' · marked not a text line' : ` · already ${labels[it.id].status}`) : '');
   $('img').src = '/img/' + it.id + '.png';
   $('img').parentElement.scrollLeft = 0;  // every line starts at its left end
   $('d1').textContent = it.tesseract || '(empty)';
