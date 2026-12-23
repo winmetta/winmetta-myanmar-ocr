@@ -144,6 +144,17 @@ def load_labels() -> dict[str, dict]:
     return out
 
 
+def clean_draft(text: str) -> str:
+    """Tesseract's draft with its usual lookalikes for Myanmar marks replaced, to prefill the text box.
+
+    Only a suggestion: the queue keeps the raw draft, and the page still shows it. A replacement can be
+    wrong (a `[` or `!` may have been ၊ rather than ။), so the person still checks it against the image."""
+    text = text.replace("\u1086", "\u1036")  # Shan final y -> anusvara ံ
+    text = re.sub("[\u1062\u1064]", "\u104a", text)  # Sgaw Karen signs -> ၊
+    text = text.replace("#", "\u104b")  # -> ။
+    return re.sub(r"(?<=[\u1000-\u103f])[1!\[\]|]", "\u104b", text)
+
+
 def check_text(text: str) -> list[str]:
     """Warnings for text that is probably not clean Unicode Myanmar."""
     bad = sorted({c for c in text if not ALLOWED.match(c)})
@@ -163,7 +174,8 @@ def save_label(item: dict, text: str, status: str) -> dict:
     if status == "labeled":
         if not text:
             raise ValueError("empty text; use discard for a line that is not text")
-        same = [name for name in ("tesseract", "pylaia") if norm(item[name]) == norm(text)]
+        drafts = {"tesseract": item["tesseract"], "tesseract-cleaned": clean_draft(item["tesseract"]), "pylaia": item["pylaia"]}
+        same = [name for name, draft in drafts.items() if norm(draft) == norm(text)]
         rec.update(text=text, label_source="human-verified" if same else "human-corrected", matched_draft=same)
     else:
         rec.update(text="", label_source="discarded")
@@ -272,7 +284,7 @@ function show() {
   $('d1').textContent = it.tesseract || '(empty)';
   $('d2').textContent = it.pylaia || '(empty)';
   // a saved line shows what was saved, so a discarded one stays empty instead of showing a draft again
-  $('text').value = labels[it.id] ? labels[it.id].text : it.tesseract || it.pylaia || '';
+  $('text').value = labels[it.id] ? labels[it.id].text : it.prefill || it.pylaia || '';
   check(); $('text').focus();
 }
 function check() {
@@ -312,6 +324,7 @@ load();
 
 def make_handler(queue: list[dict]):
     by_id = {it["id"]: it for it in queue}
+    shown = [{**it, "prefill": clean_draft(it["tesseract"])} for it in queue]
     allowed_hosts = {f"127.0.0.1:{PORT}", f"localhost:{PORT}"}
 
     class Handler(BaseHTTPRequestHandler):
@@ -340,7 +353,7 @@ def make_handler(queue: list[dict]):
             if self.path == "/":
                 self._send(200, PAGE.encode(), "text/html; charset=utf-8")
             elif self.path == "/api/state":
-                self._json(200, {"items": queue, "labels": load_labels()})
+                self._json(200, {"items": shown, "labels": load_labels()})
             elif (m := re.fullmatch(r"/img/([A-Za-z0-9._-]+)\.png", self.path)) and m.group(1) in by_id:
                 self._send(200, (PAGES / "lines" / f"{m.group(1)}.png").read_bytes(), "image/png")
             else:
