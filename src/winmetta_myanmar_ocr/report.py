@@ -72,9 +72,10 @@ a perfect read, and above 100% is possible when a model adds a lot of junk.
   (see `just real-status`). `kbrl-scan-pali` and
   `computer-edition-pali` are lines from the KBRL pilot (`scripts/kbrl_pilot.py`): the scanned print edition and the
   clean computer edition, with automatic truth. Only lines where `best:mya` read at least 70% like the Tipitaka text
-  were kept, so these two rows favour that model. Line images are read with `--psm 7`, which returns nothing for
-  some legible lines and raises their CER. `line` and `paragraph` are the
+  were kept, so these two rows favour that model. `line` and `paragraph` are the
   image kinds, `clean` and `scan` the variants (`scan` adds blur, skew, noise and JPEG).
+  A line image is read with `--psm 7`, and again with `--psm 13` if that returns almost nothing. Line figures
+  from before 2026-12-22 had no second read and are not comparable.
 - **A cell** is the CER in % for that model on that group.
 
 Sections, in order:
