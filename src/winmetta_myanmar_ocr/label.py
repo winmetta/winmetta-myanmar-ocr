@@ -213,7 +213,11 @@ PAGE = """<!doctype html>
 :root { color-scheme: light dark; font-family: system-ui, sans-serif; }
 body { max-width: 60rem; margin: 1.5rem auto; padding: 0 1rem; }
 header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: .5rem; }
-.crop { background: #fff; border: 1px solid #8886; padding: .5rem; overflow-x: auto; margin: 1rem 0; }
+.crop { background: #fff; border: 1px solid #8886; padding: .5rem; overflow-x: scroll; margin: 1rem 0; }
+/* macOS hides scrollbars until you scroll; styling them keeps this one on screen (Chrome, Safari, Edge) */
+.crop::-webkit-scrollbar { -webkit-appearance: none; height: 14px; }
+.crop::-webkit-scrollbar-track { background: #ddd; border-radius: 7px; }
+.crop::-webkit-scrollbar-thumb { background: #777; border-radius: 7px; border: 2px solid #ddd; }
 .crop img { display: block; height: 7rem; max-width: none; }
 textarea { width: 100%; box-sizing: border-box; font: 1.7rem/1.9 "Noto Sans Myanmar", "Myanmar Sangam MN", "Myanmar MN", "Padauk", sans-serif; padding: .4rem; }
 .draft { display: flex; gap: .5rem; align-items: center; margin: .25rem 0; }
@@ -233,19 +237,21 @@ button { font: inherit; padding: .35rem .8rem; cursor: pointer; }
 <textarea id="text" rows="2" lang="my" spellcheck="false" autofocus></textarea>
 <div class="warn" id="warn"></div>
 <div class="row">
-  <button id="save"><b>Save &amp; next</b> (Enter)</button>
-  <button id="skip">Skip</button>
-  <button id="discard">Not a text line</button>
   <button id="prev">Back</button>
+  <button id="save"><b>Save &amp; next</b> (Enter)</button>
+  <button id="discard">Not a text line</button>
+  <button id="skip">Skip</button>
   <label><input type="checkbox" id="all"> show already labeled</label>
 </div>
 <script>
-let items = [], labels = {}, order = [], pos = 0;
+let items = [], labels = {}, order = [], pos = 0, seen = null;  // seen: line ids already left, for Back
 const $ = id => document.getElementById(id);
 const todo = () => items.filter(it => $('all').checked || !labels[it.id]);
 async function load(keepId) {
   const d = await (await fetch('/api/state')).json();
   items = d.items; labels = d.labels;
+  // after a reload, Back still reaches earlier labels, newest first
+  seen ??= Object.values(labels).sort((a, b) => a.time.localeCompare(b.time)).map(l => l.id).filter(id => items.some(it => it.id === id));
   order = todo();
   pos = keepId ? Math.max(0, order.findIndex(it => it.id === keepId)) : 0;
   show();
@@ -259,11 +265,14 @@ function show() {
   stats();
   const it = order[pos];
   if (!it) { $('where').textContent = 'Nothing left in this view.'; $('img').removeAttribute('src'); $('text').value = ''; return; }
-  $('where').textContent = `${it.page} · ${it.id.split('-l').pop()} · ${it.split} · engines differ ${Math.round(it.disagreement * 100)}%` + (labels[it.id] ? ` · already ${labels[it.id].status}` : '');
+  // position in the whole queue, so it stays the same however many lines are hidden
+  $('where').textContent = `${items.findIndex(x => x.id === it.id) + 1} of ${items.length} · ${it.page} · ${it.id.split('-l').pop()} · ${it.split} · engines differ ${Math.round(it.disagreement * 100)}%` + (labels[it.id] ? (labels[it.id].status === 'discarded' ? ' · marked not a text line' : ` · already ${labels[it.id].status}`) : '');
   $('img').src = '/img/' + it.id + '.png';
+  $('img').parentElement.scrollLeft = 0;  // every line starts at its left end
   $('d1').textContent = it.tesseract || '(empty)';
   $('d2').textContent = it.pylaia || '(empty)';
-  $('text').value = labels[it.id]?.text || it.tesseract || it.pylaia || '';
+  // a saved line shows what was saved, so a discarded one stays empty instead of showing a draft again
+  $('text').value = labels[it.id] ? labels[it.id].text : it.tesseract || it.pylaia || '';
   check(); $('text').focus();
 }
 function check() {
@@ -275,14 +284,22 @@ async function send(status) {
   const it = order[pos]; if (!it) return;
   const r = await fetch('/api/label', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: it.id, text: $('text').value, status }) });
   if (!r.ok) { $('warn').textContent = (await r.json()).error; return; }
-  const rec = await r.json(); labels[it.id] = rec;
+  const rec = await r.json(); labels[it.id] = rec; seen.push(it.id);
   if (!$('all').checked) { order.splice(pos, 1); if (pos >= order.length) pos = 0; } else pos = Math.min(pos + 1, order.length - 1);
   show();
 }
 $('save').onclick = () => send('labeled');
 $('discard').onclick = () => send('discarded');
-$('skip').onclick = () => { pos = (pos + 1) % Math.max(order.length, 1); show(); };
-$('prev').onclick = () => { pos = Math.max(0, pos - 1); show(); };
+$('skip').onclick = () => { if (order[pos]) seen.push(order[pos].id); pos = (pos + 1) % Math.max(order.length, 1); show(); };
+function back() {
+  let id = seen.pop();
+  while (id && id === order[pos]?.id) id = seen.pop();
+  if (!id) { $('warn').textContent = 'No earlier line.'; return; }
+  let i = order.findIndex(it => it.id === id);
+  if (i < 0) { order.splice(pos, 0, items.find(it => it.id === id)); i = pos; }  // a saved line has left the view: put it back
+  pos = i; show();
+}
+$('prev').onclick = back;
 $('u1').onclick = () => { $('text').value = order[pos].tesseract; check(); $('text').focus(); };
 $('u2').onclick = () => { $('text').value = order[pos].pylaia; check(); $('text').focus(); };
 $('all').onchange = () => load(order[pos]?.id);
