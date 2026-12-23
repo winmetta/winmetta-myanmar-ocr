@@ -46,6 +46,9 @@ writes PyLaia files to `data/label/export/`.
 - Characters outside the PyLaia `syms.txt` are skipped on export and reported; a new symbol means a new output
   size, so it cannot fine-tune the current checkpoint.
 
+Labeling is local for now. A web service for invited volunteers is on hold: see
+[docs/labeling-service.md](docs/labeling-service.md) and do not start building it unless asked.
+
 ## KBRL scan pilot (`scripts/kbrl_pilot.py`)
 
 The private repo `winmetta-platform-private` keeps Tipitaka Pali PDFs (KBRL Sixth Synod scans and computer edition,

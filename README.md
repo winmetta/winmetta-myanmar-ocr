@@ -46,6 +46,12 @@ A Zawgyi PDF with a text layer gives real line crops with automatic truth. Scans
 `uv run python scripts/kbrl_pilot.py` cuts Pali lines from two KBRL PDFs in the private repo's cache (see
 `AGENTS.md`). `just render run report` then scores them as `kbrl-scan-pali` and `computer-edition-pali`.
 
+### Labeling lines
+
+`just label-serve` runs a local page to type or correct the text of real line crops (see
+[AGENTS.md](AGENTS.md)). A web service for invited volunteers is
+[planned but on hold](docs/labeling-service.md).
+
 ## Caveats
 
 Synthetic pages drawn from clean fonts are easier than real scans, so treat the scores as relative between
