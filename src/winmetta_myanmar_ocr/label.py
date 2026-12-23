@@ -213,7 +213,11 @@ PAGE = """<!doctype html>
 :root { color-scheme: light dark; font-family: system-ui, sans-serif; }
 body { max-width: 60rem; margin: 1.5rem auto; padding: 0 1rem; }
 header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: .5rem; }
-.crop { background: #fff; border: 1px solid #8886; padding: .5rem; overflow-x: auto; margin: 1rem 0; }
+.crop { background: #fff; border: 1px solid #8886; padding: .5rem; overflow-x: scroll; margin: 1rem 0; }
+/* macOS hides scrollbars until you scroll; styling them keeps this one on screen (Chrome, Safari, Edge) */
+.crop::-webkit-scrollbar { -webkit-appearance: none; height: 14px; }
+.crop::-webkit-scrollbar-track { background: #ddd; border-radius: 7px; }
+.crop::-webkit-scrollbar-thumb { background: #777; border-radius: 7px; border: 2px solid #ddd; }
 .crop img { display: block; height: 7rem; max-width: none; }
 textarea { width: 100%; box-sizing: border-box; font: 1.7rem/1.9 "Noto Sans Myanmar", "Myanmar Sangam MN", "Myanmar MN", "Padauk", sans-serif; padding: .4rem; }
 .draft { display: flex; gap: .5rem; align-items: center; margin: .25rem 0; }
@@ -263,6 +267,7 @@ function show() {
   if (!it) { $('where').textContent = 'Nothing left in this view.'; $('img').removeAttribute('src'); $('text').value = ''; return; }
   $('where').textContent = `${it.page} · ${it.id.split('-l').pop()} · ${it.split} · engines differ ${Math.round(it.disagreement * 100)}%` + (labels[it.id] ? ` · already ${labels[it.id].status}` : '');
   $('img').src = '/img/' + it.id + '.png';
+  $('img').parentElement.scrollLeft = 0;  // every line starts at its left end
   $('d1').textContent = it.tesseract || '(empty)';
   $('d2').textContent = it.pylaia || '(empty)';
   $('text').value = labels[it.id]?.text || it.tesseract || it.pylaia || '';
