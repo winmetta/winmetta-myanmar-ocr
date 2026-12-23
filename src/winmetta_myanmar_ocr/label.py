@@ -37,7 +37,7 @@ from rapidfuzz.distance import Levenshtein
 from .models import all_models
 from .paths import DATA, REAL_DIR, ROOT
 from .report import norm
-from .run import _ocr
+from .run import _ocr_with_retry
 
 PORT = 6030  # winmetta-myanmar-ocr's allocation starts at 6030 (see the workspace AGENTS.md port table)
 LABEL_DIR = DATA / "label"
@@ -106,7 +106,7 @@ def prepare() -> None:
     best = next(m for m in all_models() if m.id == "best:mya")
 
     def tess(i: str) -> str:
-        return _ocr({"image_id": i, "path": f"label/pages/lines/{i}.png", "psm": 7}, best)["output"]
+        return _ocr_with_retry({"image_id": i, "path": f"label/pages/lines/{i}.png", "psm": 7}, best)["output"]
 
     with ThreadPoolExecutor(6) as pool:
         tess_out = dict(zip(ids, pool.map(tess, ids), strict=True))

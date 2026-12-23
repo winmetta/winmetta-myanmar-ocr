@@ -33,7 +33,7 @@ The first one is the tall/short aa study (`aa_evidence.py`, `aa_pack.py`, `scrip
 
 Gets human-verified text for real line crops, to train and fairly test a recognizer.
 `just label-prepare` finds lines on the 9 scan pages (PP-OCR detector, `scripts/page_detect.py` run in
-`data/pylaia-env`), drafts each with Tesseract `best:mya` and PyLaia, and orders the queue by engine disagreement.
+`data/pylaia-env`), drafts each with Tesseract `best:mya` (rereading blank lines with `--psm 13`, as the benchmark does) and PyLaia, and orders the queue by engine disagreement.
 `just label-serve` runs a loopback-only page on **port 6030** (this repo's range starts at 6030; the workspace
 port table in `.github` does not list it yet) and `just label-stop` stops it. Labels append to
 `data/label/labels.jsonl` with `label_source` (`human-verified`, `human-corrected` or `discarded`); `just label-export`
