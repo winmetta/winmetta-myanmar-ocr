@@ -240,12 +240,14 @@ button { font: inherit; padding: .35rem .8rem; cursor: pointer; }
   <label><input type="checkbox" id="all"> show already labeled</label>
 </div>
 <script>
-let items = [], labels = {}, order = [], pos = 0;
+let items = [], labels = {}, order = [], pos = 0, seen = null;  // seen: line ids already left, for Back
 const $ = id => document.getElementById(id);
 const todo = () => items.filter(it => $('all').checked || !labels[it.id]);
 async function load(keepId) {
   const d = await (await fetch('/api/state')).json();
   items = d.items; labels = d.labels;
+  // after a reload, Back still reaches earlier labels, newest first
+  seen ??= Object.values(labels).sort((a, b) => a.time.localeCompare(b.time)).map(l => l.id).filter(id => items.some(it => it.id === id));
   order = todo();
   pos = keepId ? Math.max(0, order.findIndex(it => it.id === keepId)) : 0;
   show();
@@ -275,14 +277,22 @@ async function send(status) {
   const it = order[pos]; if (!it) return;
   const r = await fetch('/api/label', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: it.id, text: $('text').value, status }) });
   if (!r.ok) { $('warn').textContent = (await r.json()).error; return; }
-  const rec = await r.json(); labels[it.id] = rec;
+  const rec = await r.json(); labels[it.id] = rec; seen.push(it.id);
   if (!$('all').checked) { order.splice(pos, 1); if (pos >= order.length) pos = 0; } else pos = Math.min(pos + 1, order.length - 1);
   show();
 }
 $('save').onclick = () => send('labeled');
 $('discard').onclick = () => send('discarded');
-$('skip').onclick = () => { pos = (pos + 1) % Math.max(order.length, 1); show(); };
-$('prev').onclick = () => { pos = Math.max(0, pos - 1); show(); };
+$('skip').onclick = () => { if (order[pos]) seen.push(order[pos].id); pos = (pos + 1) % Math.max(order.length, 1); show(); };
+function back() {
+  let id = seen.pop();
+  while (id && id === order[pos]?.id) id = seen.pop();
+  if (!id) { $('warn').textContent = 'No earlier line.'; return; }
+  let i = order.findIndex(it => it.id === id);
+  if (i < 0) { order.splice(pos, 0, items.find(it => it.id === id)); i = pos; }  // a saved line has left the view: put it back
+  pos = i; show();
+}
+$('prev').onclick = back;
 $('u1').onclick = () => { $('text').value = order[pos].tesseract; check(); $('text').focus(); };
 $('u2').onclick = () => { $('text').value = order[pos].pylaia; check(); $('text').focus(); };
 $('all').onchange = () => load(order[pos]?.id);
