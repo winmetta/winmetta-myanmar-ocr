@@ -237,10 +237,10 @@ button { font: inherit; padding: .35rem .8rem; cursor: pointer; }
 <textarea id="text" rows="2" lang="my" spellcheck="false" autofocus></textarea>
 <div class="warn" id="warn"></div>
 <div class="row">
-  <button id="save"><b>Save &amp; next</b> (Enter)</button>
-  <button id="skip">Skip</button>
-  <button id="discard">Not a text line</button>
   <button id="prev">Back</button>
+  <button id="save"><b>Save &amp; next</b> (Enter)</button>
+  <button id="discard">Not a text line</button>
+  <button id="skip">Skip</button>
   <label><input type="checkbox" id="all"> show already labeled</label>
 </div>
 <script>
